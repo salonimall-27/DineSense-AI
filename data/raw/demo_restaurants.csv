@@ -1,0 +1,524 @@
+Restaurant ID,Restaurant Name,Country Code,City,Address,Locality,Longitude,Latitude,Cuisines,Average Cost for two,Currency,Has Table booking,Has Online delivery,Price range,Aggregate rating,Rating color,Rating text,Votes
+1800001,Grand Tandoor 1,1,Chennai,"Plot 372, Anna Nagar, Chennai",Anna Nagar,80.30362,13.108966,Healthy Food,1815,Indian Rupees(Rs.),Yes,No,3,4.3,Green,Very Good,182
+1800002,Bistro Terrace 2,1,Bengaluru,"Plot 310, Whitefield, Bengaluru",Whitefield,77.561039,12.984506,"Biryani, Street Food, Cafe",4730,Indian Rupees(Rs.),No,Yes,4,4.2,Green,Very Good,237
+1800003,Fusion Corner 3,1,Chennai,"Plot 376, Adyar, Chennai",Adyar,80.242218,13.064772,"Fast Food, Chinese",680,Indian Rupees(Rs.),No,Yes,2,3.3,Orange,Average,150
+1800004,Blue Kitchen 4,1,Kolkata,"Plot 71, Camac Street, Kolkata",Camac Street,88.3944,22.580254,Fast Food,415,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,52
+1800005,Coastal Kitchen 5,1,New Delhi,"Plot 112, Saket, New Delhi",Saket,77.1501,28.64779,"Biryani, Continental",795,Indian Rupees(Rs.),Yes,Yes,2,3.7,Yellow,Good,34
+1800006,Little Terrace 6,1,New Delhi,"Plot 316, Karol Bagh, New Delhi",Karol Bagh,77.233167,28.618885,,1055,Indian Rupees(Rs.),Yes,Yes,2,0.0,White,Not rated,1
+1800007,Artisan Courtyard 7,1,New Delhi,"Plot 211, Saket, New Delhi",Saket,77.225826,28.614337,"South Indian, Cafe",450,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,122
+1800008,The Corner 8,216,New York,"Plot 226, Brooklyn, New York",Brooklyn,-73.980187,40.700331,"Italian, Chinese",110,Dollar($),Yes,Yes,3,3.7,Yellow,Good,29
+1800009,Golden Bazaar 9,1,Bengaluru,"Plot 445, Jayanagar, Bengaluru",Jayanagar,77.650662,12.972365,"North Indian, South Indian",480,Indian Rupees(Rs.),No,Yes,1,3.1,Orange,Average,42
+1800010,Velvet Junction 10,1,Mumbai,"Plot 383, Colaba, Mumbai",Colaba,72.869922,19.09823,"Desserts, Japanese, North Indian",1110,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,61
+1800011,Green Bazaar 11,1,New Delhi,"Plot 439, Saket, New Delhi",Saket,77.214497,28.651209,Continental,460,Indian Rupees(Rs.),No,No,1,3.7,Yellow,Good,295
+1800012,Fusion Cantina 12,1,New Delhi,"Plot 76, Hauz Khas, New Delhi",Hauz Khas,77.283496,28.588517,"Japanese, Italian, American",425,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,29
+1800013,The Lounge 13,1,Chennai,"Plot 39, Nungambakkam, Chennai",Nungambakkam,80.266548,13.0883,"Italian, Street Food",745,Indian Rupees(Rs.),Yes,No,2,3.2,Orange,Average,22
+1800014,Fusion Lounge 14,1,New Delhi,"Plot 140, Khan Market, New Delhi",Khan Market,77.260151,28.600488,"Fast Food, Italian, Japanese",3360,Indian Rupees(Rs.),Yes,Yes,4,4.1,Green,Very Good,277
+1800015,Velvet House 15,1,Pune,"Plot 432, Baner, Pune",Baner,73.825965,18.477742,"Mughlai, Street Food, Chinese",495,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,471
+1800016,Metro Kitchen 16,1,New Delhi,"Plot 301, Karol Bagh, New Delhi",Karol Bagh,77.21518,28.622387,Chinese,1130,Indian Rupees(Rs.),No,No,2,3.1,Orange,Average,44
+1800017,Velvet Grill 17,1,Kolkata,"Plot 128, Park Street, Kolkata",Park Street,88.288745,22.549705,"Bakery, Seafood",720,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,18
+1800018,Copper Garden 18,1,Chennai,"Plot 210, Adyar, Chennai",Adyar,80.372377,13.146992,Bakery,450,Indian Rupees(Rs.),No,Yes,1,3.8,Yellow,Good,86
+1800019,Artisan Garden 19,1,New Delhi,"Plot 401, Connaught Place, New Delhi",Connaught Place,77.217126,28.604576,Bakery,840,Indian Rupees(Rs.),No,Yes,2,3.5,Yellow,Good,137
+1800020,Metro Bazaar 20,1,Mumbai,"Plot 115, Andheri West, Mumbai",Andheri West,72.891205,19.131067,,860,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,177
+1800021,Grand Palace 21,1,Kolkata,"Plot 82, Camac Street, Kolkata",Camac Street,88.365736,22.58183,"Chinese, Continental",915,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,92
+1800022,Fusion Atelier 22,1,Mumbai,"Plot 225, Lower Parel, Mumbai",Lower Parel,72.907934,19.022315,Cafe,985,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,260
+1800023,Copper Table 23,1,Kolkata,"Plot 240, New Town, Kolkata",New Town,88.366229,22.56222,Street Food,395,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,796
+1800024,Artisan Palace 24,1,New Delhi,"Plot 308, Karol Bagh, New Delhi",Karol Bagh,77.19086,28.57288,"Japanese, American",440,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,286
+1800025,Imperial Hub 25,1,Chennai,"Plot 369, Velachery, Chennai",Velachery,80.327267,13.097186,"Mediterranean, Chinese",290,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,389
+1800026,Green Palace 26,1,Mumbai,"Plot 71, Powai, Mumbai",Powai,72.872536,19.045783,Chinese,4050,Indian Rupees(Rs.),Yes,No,4,3.7,Yellow,Good,140
+1800027,Artisan Terrace 27,184,Singapore,"Plot 373, Marina Bay, Singapore",Marina Bay,103.849264,1.382088,Mexican,50,Dollar($),No,No,2,0.0,White,Not rated,0
+1800028,Artisan Bowl 28,1,Mumbai,"Plot 49, Juhu, Mumbai",Juhu,72.893087,19.048205,"Japanese, Chinese, Pizza",1900,Indian Rupees(Rs.),No,Yes,3,3.6,Yellow,Good,124
+1800029,The House 29,215,London,"Plot 383, Kensington, London",Kensington,-0.133886,51.482536,"Fast Food, Thai",35,Pounds(£),Yes,Yes,2,3.2,Orange,Average,20
+1800030,Metro Atelier 30,1,New Delhi,"Plot 333, Khan Market, New Delhi",Khan Market,77.215923,28.603929,"Mexican, North Indian",330,Indian Rupees(Rs.),No,No,1,3.3,Orange,Average,50
+1800031,Little Garden 31,1,New Delhi,"Plot 175, Connaught Place, New Delhi",Connaught Place,77.269227,28.642025,"North Indian, Bakery",510,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,1
+1800032,Coastal Tandoor 32,1,Bengaluru,"Plot 412, HSR Layout, Bengaluru",HSR Layout,77.587976,12.986576,"Chinese, American",505,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,109
+1800033,Chef's Kitchen 33,1,New Delhi,"Plot 141, Saket, New Delhi",Saket,77.214607,28.616328,South Indian,960,Indian Rupees(Rs.),No,Yes,2,2.9,Orange,Average,23
+1800034,Fusion Junction 34,1,Bengaluru,"Plot 365, Whitefield, Bengaluru",Whitefield,77.560927,13.01031,"Mughlai, Biryani",920,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,1462
+1800035,Copper Pavilion 35,214,Dubai,"Plot 224, Deira, Dubai",Deira,55.268813,25.225127,"Japanese, Italian",240,Emirati Diram(AED),Yes,Yes,3,4.1,Green,Very Good,114
+1800036,Little Courtyard 36,1,Mumbai,"Plot 73, Andheri West, Mumbai",Andheri West,72.865954,19.011901,"Seafood, Cafe, Chinese",875,Indian Rupees(Rs.),No,No,2,4.0,Green,Very Good,82
+1800037,Coastal Lounge 37,1,Bengaluru,"Plot 231, Jayanagar, Bengaluru",Jayanagar,77.591586,12.975082,Continental,390,Indian Rupees(Rs.),No,No,1,3.3,Orange,Average,318
+1800038,Imperial Palace 38,1,Bengaluru,"Plot 16, Whitefield, Bengaluru",Whitefield,77.599202,13.022527,"Desserts, Chinese",595,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,284
+1800039,Coastal Hub 39,1,Mumbai,"Plot 172, Bandra West, Mumbai",Bandra West,72.886368,19.047082,"Biryani, Street Food",485,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,175
+1800040,Saffron Garden 40,215,London,"Plot 124, Shoreditch, London",Shoreditch,-0.163729,51.480827,Desserts,40,Pounds(£),No,No,2,3.4,Orange,Average,224
+1800041,Velvet Terrace 41,215,London,"Plot 135, Soho, London",Soho,-0.121021,51.526395,"North Indian, Italian",55,Pounds(£),No,No,2,3.7,Yellow,Good,164
+1800042,Velvet Corner 42,1,Kolkata,"Plot 433, Camac Street, Kolkata",Camac Street,88.388904,22.535075,"South Indian, Continental",960,Indian Rupees(Rs.),No,Yes,2,3.0,Orange,Average,21
+1800043,Blue Cantina 43,184, new delhi ,"Plot 31, Clarke Quay, Singapore",Clarke Quay,103.757676,1.360558,"Japanese, North Indian",80,Dollar($),No,No,2,0.0,White,Not rated,0
+1800044,Coastal Corner 44,1,New Delhi,"Plot 186, Karol Bagh, New Delhi",Karol Bagh,77.224621,28.564069,"Street Food, Japanese, North Indian",450,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,149
+1800045,Coastal Courtyard 45,215,London,"Plot 160, Camden, London",Camden,-0.212047,51.470779,Mexican,25,Pounds(£),No,Yes,1,3.1,Orange,Average,136
+1800046,Metro Lounge 46,1,Chennai,"Plot 170, Velachery, Chennai",Velachery,80.276719,13.154544,"Chinese, Continental",3370,Indian Rupees(Rs.),Yes,No,4,4.9,Dark Green,Excellent,214
+1800047,Bistro Hub 47,1,New Delhi,"Plot 409, Saket, New Delhi",Saket,77.178583,28.625079,"Cafe, South Indian",3845,Indian Rupees(Rs.),Yes,Yes,4,3.3,Orange,Average,19
+1800048,Imperial Bowl 48,1,Bengaluru,"Plot 202, HSR Layout, Bengaluru",HSR Layout,77.604133,12.99907,Fast Food,390,Indian Rupees(Rs.),No,Yes,1,3.8,Yellow,Good,105
+1800049,Fusion Terrace 49,1,Bengaluru,"Plot 55, HSR Layout, Bengaluru",HSR Layout,77.579361,12.953354,Continental,525,Indian Rupees(Rs.),No,Yes,1,4.1,Green,Very Good,17
+1800050,Bistro Grill 50,1,New Delhi,"Plot 193, Connaught Place, New Delhi",Connaught Place,77.17697,28.580173,"Italian, North Indian",390,Indian Rupees(Rs.),No,No,1,3.9,Yellow,Good,107
+1800051,Spice Hub 51,1,New Delhi,"Plot 310, Hauz Khas, New Delhi",Hauz Khas,77.208577,28.577672,"Desserts, Cafe",1035,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,15
+1800052,Saffron Terrace 52,1,Mumbai,"Plot 282, Powai, Mumbai",Powai,72.837794,19.102856,"Mughlai, Chinese",415,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,30
+1800053,Copper Cantina 53,1,Mumbai,"Plot 275, Bandra West, Mumbai",Bandra West,72.812606,19.040278,Mexican,900,Indian Rupees(Rs.),No,No,2,3.7,Yellow,Good,44
+1800054,Blue Courtyard 54,184,Singapore,"Plot 329, Orchard, Singapore",Orchard,103.849726,1.31987,"Bakery, Fast Food",60,Dollar($),Yes,Yes,2,3.8,Yellow,Good,73
+1800055,Copper Cantina 55,1,Pune,"Plot 264, Viman Nagar, Pune",Viman Nagar,73.865632,18.567973,"Chinese, Mughlai",400,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,2
+1800056,Urban Grill 56,1,New Delhi,"Plot 382, Rajouri Garden, New Delhi",Rajouri Garden,77.210547,28.622608,"Bakery, Italian",445,Indian Rupees(Rs.),No,No,1,3.6,Yellow,Good,280
+1800057,Blue Junction 57,1,Mumbai,"Plot 198, Juhu, Mumbai",Juhu,72.839771,19.046423,"Biryani, Mughlai",1280,Indian Rupees(Rs.),No,Yes,2,3.7,Yellow,Good,67
+1800058,Green Hub 58,1,New Delhi,"Plot 294, Saket, New Delhi",Saket,77.19493,28.624801,"Chinese, American",350,Indian Rupees(Rs.),No,No,1,2.7,Orange,Average,10
+1800059,Bistro Cantina 59,1,Bengaluru,"Plot 444, Whitefield, Bengaluru",Whitefield,77.501051,13.014097,"Continental, Chinese",2410,Indian Rupees(Rs.),No,Yes,3,4.8,Dark Green,Excellent,172
+1800060,Blue Cafe 60,1,Chennai,"Plot 348, Adyar, Chennai",Adyar,80.275287,13.079435,Bakery,760,Indian Rupees(Rs.),No,No,2,4.2,Green,Very Good,165
+1800061,Spice Kitchen 61,1,New Delhi,"Plot 13, Connaught Place, New Delhi",Connaught Place,77.141206,28.628774,"Italian, Chinese, Street Food",1515,Indian Rupees(Rs.),Yes,Yes,3,3.7,Yellow,Good,111
+1800062,Copper Table 62,216,New York,"Plot 190, SoHo, New York",SoHo,-74.072218,40.715005,Italian,30,Dollar($),No,No,1,3.2,Orange,Average,27
+1800063,Metro Tandoor 63,1,Mumbai,"Plot 58, Bandra West, Mumbai",Bandra West,72.790141,19.060903,"Bakery, Continental, Chinese",425,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,30
+1800064,Heritage Terrace 64,1,Chennai,"Plot 69, Anna Nagar, Chennai",Anna Nagar,80.248923,13.13829,Thai,325,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,73
+1800065,Blue Junction 65,214,Dubai,"Plot 373, Business Bay, Dubai",Business Bay,55.289329,25.171098,Italian,75,Emirati Diram(AED),No,No,1,4.5,Dark Green,Excellent,166
+1800066,Chef's Bowl 66,1,New Delhi,"Plot 41, Saket, New Delhi",Saket,77.224691,28.614111,"American, Chinese",745,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,307
+1800067,Royal Corner 67,1,Bengaluru,"Plot 290, Whitefield, Bengaluru",Whitefield,77.606354,12.959151,"Mexican, Street Food, Desserts",600,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,804
+1800068,Urban Bazaar 68,1,New Delhi,"Plot 294, Khan Market, New Delhi",Khan Market,77.173918,28.618486,"North Indian, Pizza",315,Indian Rupees(Rs.),No,Yes,1,3.6,Yellow,Good,134
+1800069,Grand House 69,1,Chennai,"Plot 402, Adyar, Chennai",Adyar,80.256268,13.121364,"Desserts, American",310,Indian Rupees(Rs.),No,No,1,0.0,White,Not rated,3
+1800070,Fusion Pavilion 70,1,Chennai,"Plot 194, Adyar, Chennai",Adyar,80.253802,13.072108,American,915,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,140
+1800071,Saffron Bazaar 71,1,Pune,"Plot 388, Baner, Pune",Baner,73.878887,18.505893,Chinese,925,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,113
+1800072,Coastal Terrace 72,1,Mumbai,"Plot 122, Juhu, Mumbai",Juhu,72.868115,19.077826,Italian,1375,Indian Rupees(Rs.),Yes,Yes,2,3.6,Yellow,Good,13
+1800073,Saffron Terrace 73,1,Hyderabad,"Plot 225, Banjara Hills, Hyderabad",Banjara Hills,78.493797,17.426567,"North Indian, South Indian",1750,Indian Rupees(Rs.),Yes,No,3,3.5,Yellow,Good,257
+1800074,Saffron Pavilion 74,1,Pune,"Plot 123, Shivaji Nagar, Pune",Shivaji Nagar,73.837882,18.490328,"Mexican, Healthy Food, Street Food",1895,Indian Rupees(Rs.),No,No,3,4.0,Green,Very Good,208
+1800075,Grand House 75,1,Hyderabad,"Plot 94, Jubilee Hills, Hyderabad",Jubilee Hills,78.470724,17.435892,"Fast Food, North Indian, Cafe",1965,Indian Rupees(Rs.),Yes,No,3,3.8,Yellow,Good,27
+1800076,Grand Junction 76,1,New Delhi,"Plot 252, Connaught Place, New Delhi",Connaught Place,77.18847,28.712222,"North Indian, Chinese, Japanese",510,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,101
+1800077,Blue Courtyard 77,1,Bengaluru,"Plot 345, Koramangala, Bengaluru",Koramangala,77.571638,12.977913,"Desserts, Chinese, Mughlai",3465,Indian Rupees(Rs.),Yes,No,4,0.0,White,Not rated,2
+1800078,Saffron Junction 78,1,Kolkata,"Plot 133, Salt Lake, Kolkata",Salt Lake,0.0,0.0,"Cafe, Street Food",1465,Indian Rupees(Rs.),No,Yes,3,4.4,Green,Very Good,129
+1800079,The Table 79,1,New Delhi,"Plot 196, Connaught Place, New Delhi",Connaught Place,77.182757,28.614009,"North Indian, Biryani",1405,Indian Rupees(Rs.),Yes,No,3,3.8,Yellow,Good,64
+1800080,Urban Garden 80,1,Chennai,"Plot 29, Adyar, Chennai",Adyar,80.272003,13.08486,"Street Food, Desserts",675,Indian Rupees(Rs.),Yes,No,2,4.0,Green,Very Good,97
+1800081,The Plate 81,1,Bengaluru,"Plot 338, Jayanagar, Bengaluru",Jayanagar,77.604143,13.005293,"South Indian, Seafood",4685,Indian Rupees(Rs.),Yes,Yes,4,4.0,Green,Very Good,33
+1800082,Little House 82,1,Kolkata,"Plot 68, Ballygunge, Kolkata",Ballygunge,88.349489,22.635661,Bakery,655,Indian Rupees(Rs.),No,No,2,3.4,Orange,Average,110
+1800083,Metro Bazaar 83,1,Mumbai,"Plot 218, Colaba, Mumbai",Colaba,72.849693,19.105914,North Indian,645,Indian Rupees(Rs.),No,Yes,1,4.3,Green,Very Good,446
+1800084,Bistro Table 84,1,New Delhi,"Plot 241, Connaught Place, New Delhi",Connaught Place,77.16602,28.682517,"Fast Food, Chinese",400,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,45
+1800085,Grand Kitchen 85,1,Mumbai,"Plot 102, Lower Parel, Mumbai",Lower Parel,72.860582,19.107037,"Mediterranean, Chinese, Fast Food",875,Indian Rupees(Rs.),No,No,2,4.0,Green,Very Good,296
+1800086,Bistro Garden 86,1,Mumbai,"Plot 442, Lower Parel, Mumbai",Lower Parel,72.897284,19.055817,"Fast Food, Healthy Food, Desserts",1415,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,213
+1800087,Golden Courtyard 87,214,Dubai,"Plot 164, Downtown Dubai, Dubai",Downtown Dubai,55.329726,25.169755,"South Indian, Biryani",585,Emirati Diram(AED),Yes,Yes,4,4.8,Dark Green,Excellent,111
+1800088,Fusion Bazaar 88,1,Mumbai,"Plot 89, Colaba, Mumbai",Colaba,72.876351,19.103107,Fast Food,2030,Indian Rupees(Rs.),Yes,No,3,3.9,Yellow,Good,59
+1800089,Imperial Garden 89,1,Pune,"Plot 384, Baner, Pune",Baner,73.907427,18.574194,"Mediterranean, Bakery",295,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,1
+1800090,Artisan Grill 90,1,Bengaluru,"Plot 434, Koramangala, Bengaluru",Koramangala,77.603366,12.973716,Seafood,1065,Indian Rupees(Rs.),No,Yes,2,2.8,Orange,Average,82
+1800091,Heritage Lounge 91,216,New York,"Plot 62, Midtown, New York",Midtown,-74.039787,40.672289,"Cafe, Chinese, Japanese",60,Dollar($),No,Yes,2,2.5,Orange,Average,38
+1800092,Metro Cantina 92,1,Kolkata,"Plot 239, Salt Lake, Kolkata",Salt Lake,88.383691,22.586738,"North Indian, Continental, Desserts",615,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,331
+1800093,Spice Cafe 93,1,New Delhi,"Plot 198, Saket, New Delhi",Saket,77.14327,28.639871,American,1050,Indian Rupees(Rs.),No,Yes,2,4.9,Dark Green,Excellent,206
+1800094,The Bazaar 94,1,Bengaluru,"Plot 78, Whitefield, Bengaluru",Whitefield,77.558466,12.953165,"North Indian, Mughlai, Italian",1475,Indian Rupees(Rs.),No,No,3,4.3,Green,Very Good,1056
+1800095,Coastal Hub 95,1,Hyderabad,"Plot 66, Banjara Hills, Hyderabad",Banjara Hills,78.477811,17.370638,"North Indian, Healthy Food",330,Indian Rupees(Rs.),No,No,1,0.0,White,Not rated,3
+1800096,Golden Cafe 96,1,Kolkata,"Plot 95, New Town, Kolkata",New Town,88.37807,22.601619,"Chinese, Japanese, Continental",930,Indian Rupees(Rs.),No,No,2,3.6,Yellow,Good,93
+1800097,Heritage Cantina 97,1,New Delhi,"Plot 27, Saket, New Delhi",Saket,77.220774,28.57587,"Mediterranean, Bakery",340,Indian Rupees(Rs.),No,No,1,3.6,Yellow,Good,188
+1800098,Green Bazaar 98,1,New Delhi,"Plot 66, Hauz Khas, New Delhi",Hauz Khas,77.191792,28.606758,Continental,3430,Indian Rupees(Rs.),Yes,Yes,4,4.9,Dark Green,Excellent,57
+1800099,Chef's Garden 99,1,New Delhi,"Plot 324, Saket, New Delhi",Saket,77.243842,28.691925,"Cafe, Street Food, Continental",375,Indian Rupees(Rs.),No,No,1,4.1,Green,Very Good,280
+1800100,Copper Grill 100,1,New Delhi,"Plot 110, Karol Bagh, New Delhi",Karol Bagh,77.151759,28.583513,"Desserts, South Indian",3335,Indian Rupees(Rs.),Yes,No,4,0.0,White,Not rated,2
+1800101,Royal Tandoor 101,1,Pune,"Plot 301, Kothrud, Pune",Kothrud,73.909775,18.601802,"Desserts, North Indian, Mexican",985,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,675
+1800102,Fusion Plate 102,1,Pune,"Plot 58, Shivaji Nagar, Pune",Shivaji Nagar,73.87279,18.490518,"Desserts, Street Food, Fast Food",1300,Indian Rupees(Rs.),Yes,No,3,3.8,Yellow,Good,106
+1800103,Urban Cafe 103,216,New York,"Plot 66, East Village, New York",East Village,-73.990251,40.772505,"Seafood, Street Food",45,Dollar($),No,Yes,2,3.9,Yellow,Good,73
+1800104,Imperial Terrace 104,1,Hyderabad,"Plot 116, Secunderabad, Hyderabad",Secunderabad,78.44806,17.372623,"Street Food, Japanese",1005,Indian Rupees(Rs.),Yes,Yes,2,3.7,Yellow,Good,186
+1800105,Saffron Palace 105,1,Chennai,"Plot 279, T. Nagar, Chennai",T. Nagar,80.273077,13.087332,"Italian, Cafe",435,Indian Rupees(Rs.),No,Yes,1,2.8,Orange,Average,19
+1800106,Chef's Terrace 106,214,Dubai,"Plot 109, Business Bay, Dubai",Business Bay,55.308561,25.189944,North Indian,125,Emirati Diram(AED),No,Yes,2,3.3,Orange,Average,603
+1800107,Metro Bowl 107,1,Kolkata,"Plot 427, Park Street, Kolkata",Park Street,88.416973,22.540041,"Italian, South Indian, Biryani",2600,Indian Rupees(Rs.),Yes,Yes,4,3.4,Orange,Average,48
+1800108,Metro Pavilion 108,1,Bengaluru,"Plot 434, Indiranagar, Bengaluru",Indiranagar,77.569099,12.949607,Japanese,595,Indian Rupees(Rs.),No,No,1,3.2,Orange,Average,45
+1800109,Grand Hub 109,1,Mumbai,"Plot 238, Bandra West, Mumbai",Bandra West,72.87858,19.020452,"Street Food, Cafe",1810,Indian Rupees(Rs.),Yes,No,3,4.1,Green,Very Good,466
+1800110,Royal Grill 110,1,Kolkata,"Plot 416, New Town, Kolkata",New Town,88.307168,22.568422,"Fast Food, Desserts",915,Indian Rupees(Rs.),No,No,2,4.0,Green,Very Good,191
+1800111,Imperial House 111,1,Mumbai,"Plot 69, Juhu, Mumbai",Juhu,72.917344,19.074077,"Fast Food, Desserts",615,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,97
+1800112,Grand Junction 112,216,New York,"Plot 32, SoHo, New York",SoHo,-74.068195,40.814799,"North Indian, Chinese",65,Dollar($),Yes,No,2,2.7,Orange,Average,274
+1800113,Saffron Garden 113,214,Dubai,"Plot 339, Jumeirah, Dubai",Jumeirah,55.275908,25.175723,Japanese,530,Emirati Diram(AED),Yes,No,4,3.4,Orange,Average,154
+1800114,Spice Pavilion 114,1,Mumbai,"Plot 359, Lower Parel, Mumbai",Lower Parel,72.879571,19.023776,"Bakery, South Indian",2675,Indian Rupees(Rs.),Yes,No,3,3.8,Yellow,Good,27
+1800115,Imperial Bowl 115,216,New York,"Plot 441, Manhattan, New York",Manhattan,-73.922457,40.717302,"Biryani, Desserts",170,Dollar($),Yes,No,4,3.8,Yellow,Good,113
+1800116,Saffron Atelier 116,214,Dubai,"Plot 390, Deira, Dubai",Deira,55.214273,25.19684,"Biryani, Mexican",50,Emirati Diram(AED),No,Yes,1,3.4,Orange,Average,175
+1800117,Blue Tandoor 117,1,New Delhi,"Plot 21, Karol Bagh, New Delhi",Karol Bagh,77.190282,28.644457,"Italian, Seafood",2115,Indian Rupees(Rs.),Yes,No,3,4.9,Dark Green,Excellent,48
+1800118,Imperial House 118,216,New York,"Plot 437, SoHo, New York",SoHo,-74.087388,40.71775,"Desserts, South Indian",50,Dollar($),No,No,2,4.1,Green,Very Good,135
+1800119,Chef's Table 119,215,London,"Plot 350, Camden, London",Camden,-0.10638,51.488705,Chinese,15,Pounds(£),No,Yes,1,3.2,Orange,Average,50
+1800120,Heritage Courtyard 120,1,Pune,"Plot 155, Baner, Pune",Baner,73.849197,18.519321,"South Indian, Cafe",690,Indian Rupees(Rs.),No,Yes,2,4.5,Dark Green,Excellent,316
+1800121,Heritage Tandoor 121,1,Pune,"Plot 278, Kothrud, Pune",Kothrud,0.0,0.0,Fast Food,1045,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,764
+1800122,Spice Cantina 122,1,Hyderabad,"Plot 217, Secunderabad, Hyderabad",Secunderabad,78.459484,17.343833,"North Indian, South Indian",650,Indian Rupees(Rs.),Yes,Yes,2,3.6,Yellow,Good,116
+1800123,Green Junction 123,1,Bengaluru,"Plot 208, Indiranagar, Bengaluru",Indiranagar,77.547462,12.981992,"Bakery, Street Food",485,Indian Rupees(Rs.),No,No,1,4.2,Green,Very Good,461
+1800124,Bistro Pavilion 124,1,New Delhi,"Plot 191, Saket, New Delhi",Saket,77.208723,28.555858,"Street Food, North Indian",715,Indian Rupees(Rs.),No,Yes,2,4.0,Green,Very Good,105
+1800125,Bistro Lounge 125,1,Chennai,"Plot 241, T. Nagar, Chennai",T. Nagar,80.27068,13.099396,"Mexican, Pizza",330,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,320
+1800126,Heritage Bowl 126,1,Pune,"Plot 250, Kothrud, Pune",Kothrud,73.899461,18.547323,"Mexican, Italian",1085,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,42
+1800127,Velvet Cantina 127,1,Hyderabad,"Plot 149, Banjara Hills, Hyderabad",Banjara Hills,78.477645,17.392685,"Cafe, Chinese",480,Indian Rupees(Rs.),No,Yes,1,3.1,Orange,Average,54
+1800128,Coastal Palace 128,1,New Delhi,"Plot 363, Hauz Khas, New Delhi",Hauz Khas,77.232524,28.603423,Bakery,505,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,321
+1800129,The Corner 129,215,London,"Plot 168, Soho, London",Soho,-0.103852,51.499884,"Chinese, Fast Food",55,Pounds(£),No,No,2,4.1,Green,Very Good,840
+1800130,The Bowl 130,1,Mumbai,"Plot 275, Powai, Mumbai",Powai,72.861712,19.125774,South Indian,1185,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,81
+1800131,The Hub 131,1,Mumbai,"Plot 345, Andheri West, Mumbai",Andheri West,72.823414,19.055644,"Fast Food, Mexican",3485,Indian Rupees(Rs.),No,Yes,4,3.5,Yellow,Good,105
+1800132,Chef's Terrace 132,184,Singapore,"Plot 331, Orchard, Singapore",Orchard,103.837644,1.324785,Mexican,70,Dollar($),No,Yes,2,3.1,Orange,Average,27
+1800133,Artisan Garden 133,214,Dubai,"Plot 384, Jumeirah, Dubai",Jumeirah,55.229066,25.202871,"Street Food, Cafe, Fast Food",60,Emirati Diram(AED),No,No,1,4.4,Green,Very Good,177
+1800134,Green Junction 134,1,Mumbai,"Plot 157, Colaba, Mumbai",Colaba,72.881019,19.031388,"Pizza, Chinese",575,Indian Rupees(Rs.),No,Yes,1,3.7,Yellow,Good,146
+1800135,Velvet House 135,214,Dubai,"Plot 210, Deira, Dubai",Deira,55.302582,25.168941,"Biryani, Chinese, Seafood",100,Emirati Diram(AED),Yes,No,2,0.0,White,Not rated,2
+1800136,Bistro Pavilion 136,1,Bengaluru,"Plot 210, Indiranagar, Bengaluru",Indiranagar,77.586346,12.999479,North Indian,950,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not rated,1
+1800137,Metro Grill 137,1,Bengaluru,"Plot 346, Jayanagar, Bengaluru",Jayanagar,77.585778,12.972687,"North Indian, Desserts",460,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,310
+1800138,Little Kitchen 138,1,Mumbai,"Plot 221, Powai, Mumbai",Powai,72.859121,19.072796,"North Indian, South Indian, Continental",475,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,291
+1800139,Artisan Terrace 139,184,Singapore,"Plot 388, Marina Bay, Singapore",Marina Bay,103.875458,1.351743,Desserts,30,Dollar($),No,Yes,1,3.7,Yellow,Good,108
+1800140,Golden Cafe 140,1,Bengaluru,"Plot 125, Indiranagar, Bengaluru",Indiranagar,77.601789,12.880534,"Healthy Food, Fast Food",355,Indian Rupees(Rs.),No,Yes,1,4.1,Green,Very Good,58
+1800141,Saffron Courtyard 141,1,Mumbai,"Plot 338, Lower Parel, Mumbai",Lower Parel,72.85098,19.143076,"Mexican, Continental",645,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,2427
+1800142,Metro Table 142,1,New Delhi,"Plot 418, Hauz Khas, New Delhi",Hauz Khas,77.145643,28.59665,"Mughlai, Pizza",340,Indian Rupees(Rs.),No,Yes,1,4.1,Green,Very Good,146
+1800143,The Bowl 143,1,Mumbai,"Plot 21, Andheri West, Mumbai",Andheri West,72.808479,19.026758,North Indian,435,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,123
+1800144,Little Corner 144,1,New Delhi,"Plot 145, Hauz Khas, New Delhi",Hauz Khas,77.236198,28.649684,"Continental, Italian",1995,Indian Rupees(Rs.),No,No,3,4.0,Green,Very Good,297
+1800145,Royal Cantina 145,215,London,"Plot 192, Shoreditch, London",Shoreditch,-0.118617,51.561222,Biryani,25,Pounds(£),No,Yes,1,3.3,Orange,Average,109
+1800146,Grand Kitchen 146,1,New Delhi,"Plot 76, Rajouri Garden, New Delhi",Rajouri Garden,77.226128,28.62085,"Seafood, Italian",1660,Indian Rupees(Rs.),Yes,No,3,4.0,Green,Very Good,137
+1800147,Copper Pavilion 147,1,Mumbai,"Plot 267, Colaba, Mumbai",Colaba,72.915096,19.09078,Healthy Food,2745,Indian Rupees(Rs.),No,Yes,3,4.3,Green,Very Good,232
+1800148,Chef's House 148,1,Mumbai,"Plot 403, Bandra West, Mumbai",Bandra West,72.891498,19.170639,"North Indian, Bakery",1630,Indian Rupees(Rs.),No,Yes,3,3.5,Yellow,Good,36
+1800149,Heritage Lounge 149,1,New Delhi,"Plot 267, Hauz Khas, New Delhi",Hauz Khas,77.232712,28.585569,"Chinese, Pizza",1080,Indian Rupees(Rs.),No,No,2,0.0,White,Not rated,1
+1800150,Coastal Lounge 150,216,New York,"Plot 159, East Village, New York",East Village,-74.035779,40.691234,"South Indian, Fast Food",95,Dollar($),No,Yes,3,0.0,White,Not rated,0
+1800151,Royal Pavilion 151,1,Pune,"Plot 285, Baner, Pune",Baner,73.795782,18.485317,"Chinese, Cafe, Bakery",300,Indian Rupees(Rs.),No,Yes,1,2.8,Orange,Average,54
+1800152,Saffron Atelier 152,1,Bengaluru,"Plot 211, Koramangala, Bengaluru",Koramangala,77.58841,12.952716,"Bakery, Healthy Food",1265,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,382
+1800153,Copper Terrace 153,1,New Delhi,"Plot 105, Saket, New Delhi",Saket,77.209395,28.614386,"Mughlai, Seafood",950,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,152
+1800154,Green Garden 154,214,Dubai,"Plot 321, Deira, Dubai",Deira,55.233085,25.221778,Mughlai,45,Emirati Diram(AED),No,No,1,3.5,Yellow,Good,327
+1800155,Saffron Plate 155,1,Hyderabad,"Plot 199, Jubilee Hills, Hyderabad",Jubilee Hills,78.464982,17.40223,"North Indian, Street Food",3660,Indian Rupees(Rs.),Yes,No,4,3.5,Yellow,Good,139
+1800156,Heritage Kitchen 156,1,Hyderabad,"Plot 187, Madhapur, Hyderabad",Madhapur,78.459233,17.301795,"Fast Food, Cafe",325,Indian Rupees(Rs.),No,Yes,1,3.8,Yellow,Good,43
+1800157,Golden Grill 157,1,New Delhi,"Plot 392, Hauz Khas, New Delhi",Hauz Khas,77.164267,28.506668,Continental,935,Indian Rupees(Rs.),No,No,2,4.0,Green,Very Good,199
+1800158,Copper Hub 158,1,Mumbai,"Plot 34, Colaba, Mumbai",Colaba,72.893333,19.020688,Mughlai,590,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,71
+1800159,Bistro Corner 159,214,Dubai,"Plot 125, Deira, Dubai",Deira,55.283728,25.189586,"Desserts, Pizza",70,Emirati Diram(AED),No,Yes,1,3.9,Yellow,Good,187
+1800160,Blue Cantina 160,1,Bengaluru,"Plot 382, Indiranagar, Bengaluru",Indiranagar,77.609281,12.962136,Italian,445,Indian Rupees(Rs.),No,No,1,3.7,Yellow,Good,300
+1800161,Urban Garden 161,1,Mumbai,"Plot 446, Lower Parel, Mumbai",Lower Parel,72.860496,19.074824,"Pizza, North Indian",1635,Indian Rupees(Rs.),No,No,3,3.8,Yellow,Good,268
+1800162,Urban Junction 162,1,Mumbai,"Plot 310, Lower Parel, Mumbai",Lower Parel,72.903931,19.128571,"Japanese, Street Food",2545,Indian Rupees(Rs.),Yes,No,3,4.5,Dark Green,Excellent,869
+1800163,Grand Garden 163,184,Singapore,"Plot 406, Clarke Quay, Singapore",Clarke Quay,103.908417,1.368912,Fast Food,50,Dollar($),No,Yes,2,3.7,Yellow,Good,527
+1800164,Royal Courtyard 164,1,Chennai,"Plot 342, T. Nagar, Chennai",T. Nagar,80.272192,13.058234,"Mexican, Mughlai",720,Indian Rupees(Rs.),No,No,2,4.1,Green,Very Good,437
+1800165,Urban Corner 165,184,Singapore,"Plot 284, Clarke Quay, Singapore",Clarke Quay,103.830608,1.294004,"Continental, North Indian",70,Dollar($),No,No,2,3.9,Yellow,Good,68
+1800166,Green House 166,1,Hyderabad,"Plot 158, Banjara Hills, Hyderabad",Banjara Hills,78.496876,17.327338,"Seafood, Biryani",420,Indian Rupees(Rs.),No,No,1,4.3,Green,Very Good,84
+1800167,Heritage Kitchen 167,1,Bengaluru,"Plot 368, HSR Layout, Bengaluru",HSR Layout,77.584774,12.906458,"North Indian, Chinese",450,Indian Rupees(Rs.),No,Yes,1,3.0,Orange,Average,195
+1800168,Little Bowl 168,1,Bengaluru,"Plot 310, HSR Layout, Bengaluru",HSR Layout,77.560191,12.93807,"North Indian, Mediterranean",2020,Indian Rupees(Rs.),No,Yes,3,4.9,Dark Green,Excellent,177
+1800169,Metro Kitchen 169,216,New York,"Plot 109, SoHo, New York",SoHo,-74.020111,40.694072,"Mediterranean, Continental, Biryani",55,Dollar($),Yes,Yes,2,3.2,Orange,Average,72
+1800170,Bistro Junction 170,1,Hyderabad,"Plot 313, Secunderabad, Hyderabad",Secunderabad,78.532988,17.369582,"Bakery, Thai",495,Indian Rupees(Rs.),No,No,1,2.7,Orange,Average,74
+1800171,Fusion Tandoor 171,1,New Delhi,"Plot 86, Connaught Place, New Delhi",Connaught Place,77.21661,28.583057,"North Indian, Desserts",860,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,268
+1800172,Metro Bowl 172,1,Mumbai,"Plot 280, Juhu, Mumbai",Juhu,72.955072,19.114173,"American, Italian",815,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not rated,1
+1800173,Urban Bowl 173,1,Chennai,"Plot 125, Anna Nagar, Chennai",Anna Nagar,80.302384,13.095258,"North Indian, Chinese",1030,Indian Rupees(Rs.),Yes,Yes,2,4.4,Green,Very Good,310
+1800174,Green Hub 174,214,Dubai,"Plot 353, Deira, Dubai",Deira,55.207783,25.197317,Fast Food,55,Emirati Diram(AED),No,Yes,1,3.9,Yellow,Good,166
+1800175,Spice Lounge 175,1,New Delhi,"Plot 213, Rajouri Garden, New Delhi",Rajouri Garden,77.178713,28.583451,South Indian,4225,Indian Rupees(Rs.),Yes,No,4,4.0,Green,Very Good,88
+1800176,Chef's Cantina 176,1,Mumbai,"Plot 164, Colaba, Mumbai",Colaba,72.818931,19.093493,"Mexican, Desserts, Street Food",525,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,129
+1800177,Bistro Palace 177,216,New York,"Plot 280, Brooklyn, New York",Brooklyn,-73.998953,40.679846,"Cafe, Italian",20,Dollar($),No,No,1,3.8,Yellow,Good,57
+1800178,Urban Tandoor 178,1,Kolkata,"Plot 112, Salt Lake, Kolkata",Salt Lake,88.39778,22.537911,"Continental, Seafood",435,Indian Rupees(Rs.),No,No,1,3.3,Orange,Average,696
+1800179,Blue Hub 179,1,Chennai,"Plot 277, Nungambakkam, Chennai",Nungambakkam,80.314026,13.053905,"Continental, Chinese",450,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,32
+1800180,Copper Hub 180,1,Hyderabad,"Plot 130, Banjara Hills, Hyderabad",Banjara Hills,78.51553,17.326619,"South Indian, Desserts",850,Indian Rupees(Rs.),No,No,2,3.5,Yellow,Good,53
+1800181,Velvet Kitchen 181,1,Hyderabad,"Plot 425, Banjara Hills, Hyderabad",Banjara Hills,78.534058,17.37957,Biryani,400,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,506
+1800182,Saffron Grill 182,214,Dubai,"Plot 374, Dubai Marina, Dubai",Dubai Marina,55.291402,25.184318,"Japanese, Mughlai",155,Emirati Diram(AED),Yes,Yes,2,4.9,Dark Green,Excellent,92
+1800183,Urban Cafe 183,214,Dubai,"Plot 237, Downtown Dubai, Dubai",Downtown Dubai,55.270075,25.175862,"North Indian, Continental, Desserts",220,Emirati Diram(AED),Yes,Yes,3,3.7,Yellow,Good,130
+1800184,Velvet Garden 184,1,New Delhi,"Plot 103, Karol Bagh, New Delhi",Karol Bagh,77.233187,28.590949,Italian,730,Indian Rupees(Rs.),No,No,2,3.0,Orange,Average,113
+1800185,Heritage Tandoor 185,1,Mumbai,"Plot 360, Powai, Mumbai",Powai,72.825706,19.051846,Desserts,445,Indian Rupees(Rs.),No,No,1,0.0,White,Not rated,2
+1800186,Coastal House 186,214,Dubai,"Plot 81, Jumeirah, Dubai",Jumeirah,55.275897,25.222135,"Mediterranean, Chinese",45,Emirati Diram(AED),No,Yes,1,3.8,Yellow,Good,8
+1800187,Heritage Corner 187,1,Kolkata,"Plot 314, Salt Lake, Kolkata",Salt Lake,88.361283,22.597329,"Biryani, Desserts",285,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,30
+1800188,Velvet Kitchen 188,1,Pune,"Plot 226, Kothrud, Pune",Kothrud,73.850766,18.488732,"North Indian, Street Food, Pizza",1720,Indian Rupees(Rs.),No,No,3,3.8,Yellow,Good,1280
+1800189,Copper Palace 189,1,New Delhi,"Plot 255, Saket, New Delhi",Saket,77.146827,28.584797,Mughlai,340,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,85
+1800190,Copper Junction 190,1,Mumbai,"Plot 333, Powai, Mumbai",Powai,72.900057,19.034084,Biryani,660,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,49
+1800191,Artisan Cafe 191,1,Mumbai,"Plot 268, Juhu, Mumbai",Juhu,72.91157,19.102946,"Biryani, Italian",825,Indian Rupees(Rs.),No,Yes,2,4.5,Dark Green,Excellent,104
+1800192,Royal Courtyard 192,1,Mumbai,"Plot 241, Colaba, Mumbai",Colaba,72.878078,19.079306,"South Indian, Japanese",600,Indian Rupees(Rs.),No,No,1,4.0,Green,Very Good,240
+1800193,Spice Lounge 193,1,Mumbai,"Plot 130, Colaba, Mumbai",Colaba,72.911643,19.066914,"Continental, Mediterranean",560,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,52
+1800194,Velvet Garden 194,1,Bengaluru,"Plot 74, Koramangala, Bengaluru",Koramangala,77.575866,12.971852,Continental,495,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,84
+1800195,Green Palace 195,184,Singapore,"Plot 176, Clarke Quay, Singapore",Clarke Quay,103.907087,1.293848,Healthy Food,35,Dollar($),No,Yes,1,3.8,Yellow,Good,386
+1800196,Fusion House 196,1,Pune,"Plot 321, Viman Nagar, Pune",Viman Nagar,73.882313,18.540714,"Mughlai, Chinese",930,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,230
+1800197,The Terrace 197,184,Singapore,"Plot 398, Clarke Quay, Singapore",Clarke Quay,103.807914,1.356516,Bakery,70,Dollar($),No,No,2,4.0,Green,Very Good,603
+1800198,Artisan Junction 198,1,Pune,"Plot 361, Kothrud, Pune",Kothrud,73.819123,18.496687,North Indian,2685,Indian Rupees(Rs.),No,Yes,4,4.2,Green,Very Good,375
+1800199,Heritage Courtyard 199,216,New York,"Plot 436, Midtown, New York",Midtown,-73.988097,40.723421,Thai,55,Dollar($),Yes,Yes,2,3.5,Yellow,Good,54
+1800200,Copper Tandoor 200,1,New Delhi,"Plot 370, Khan Market, New Delhi",Khan Market,77.178802,28.616652,Italian,730,Indian Rupees(Rs.),No,No,2,4.3,Green,Very Good,174
+1800201,Imperial Bowl 201,1,Pune,"Plot 357, Kothrud, Pune",Kothrud,73.856661,18.586477,"Italian, Chinese",640,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,39
+1800202,Saffron Cafe 202,1,Kolkata,"Plot 350, Park Street, Kolkata",Park Street,88.373589,22.600625,"Biryani, Fast Food",2200,Indian Rupees(Rs.),No,No,4,3.3,Orange,Average,345
+1800203,Spice Tandoor 203,1,Hyderabad,"Plot 113, Gachibowli, Hyderabad",Gachibowli,78.487556,17.429281,Thai,1830,Indian Rupees(Rs.),Yes,No,3,3.4,Orange,Average,195
+1800204,Imperial Cafe 204,1,Bengaluru,"Plot 111, Whitefield, Bengaluru",Whitefield,77.558966,12.897114,Chinese,580,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,92
+1800205,Imperial Pavilion 205,184,Singapore,"Plot 292, Orchard, Singapore",Orchard,103.818663,1.423199,Biryani,85,Dollar($),No,Yes,2,3.2,Orange,Average,39
+1800206,Bistro Lounge 206,215,London,"Plot 117, Camden, London",Camden,-0.073517,51.504059,"Japanese, Bakery",0,Pounds(£),Yes,Yes,2,4.4,Green,Very Good,336
+1800207,Blue Courtyard 207,214,Dubai,"Plot 158, Dubai Marina, Dubai",Dubai Marina,55.243974,25.187811,Street Food,90,Emirati Diram(AED),No,No,2,3.1,Orange,Average,61
+1800208,Green Cafe 208,1,Hyderabad,"Plot 394, Banjara Hills, Hyderabad",Banjara Hills,78.512587,17.375536,Biryani,1890,Indian Rupees(Rs.),Yes,Yes,3,4.4,Green,Very Good,262
+1800209,Heritage House 209,215,London,"Plot 292, Soho, London",Soho,-0.075057,51.464311,North Indian,40,Pounds(£),Yes,No,2,3.4,Orange,Average,123
+1800210,Saffron Bazaar 210,1,Pune,"Plot 156, Baner, Pune",Baner,73.894905,18.5329,"Italian, Mughlai, Biryani",910,Indian Rupees(Rs.),Yes,No,2,3.6,Yellow,Good,172
+1800211,Golden Terrace 211,1,Mumbai,"Plot 232, Powai, Mumbai",Powai,72.845002,19.110855,"Chinese, Mughlai",4025,Indian Rupees(Rs.),No,Yes,4,0.0,White,Not rated,1
+1800212,Golden Garden 212,214,Dubai,"Plot 158, Deira, Dubai",Deira,55.260648,25.210768,"Italian, Fast Food",355,Emirati Diram(AED),No,No,4,4.4,Green,Very Good,610
+1800213,Royal Terrace 213,1,Hyderabad,"Plot 44, Banjara Hills, Hyderabad",Banjara Hills,78.523381,17.340942,Cafe,300,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,97
+1800214,Imperial Cafe 214,1,Pune,"Plot 317, Kothrud, Pune",Kothrud,73.829255,18.553208,Bakery,3505,Indian Rupees(Rs.),No,No,4,3.8,Yellow,Good,260
+1800215,Bistro Plate 215,1,Bengaluru,"Plot 224, Indiranagar, Bengaluru",Indiranagar,77.599213,12.998142,"Fast Food, North Indian",545,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,77
+1800216,Royal Kitchen 216,1,Pune,"Plot 112, Kothrud, Pune",Kothrud,73.880768,18.526893,Chinese,3670,Indian Rupees(Rs.),No,No,4,4.4,Green,Very Good,96
+1800217,Velvet Atelier 217,1,New Delhi,"Plot 24, Connaught Place, New Delhi",Connaught Place,77.253302,28.574527,"Japanese, Bakery",480,Indian Rupees(Rs.),No,Yes,1,3.5,Yellow,Good,145
+1800218,Urban Kitchen 218,1,Pune,"Plot 68, Kothrud, Pune",Kothrud,73.866167,18.52877,"Fast Food, Biryani",820,Indian Rupees(Rs.),Yes,Yes,2,0.0,White,Not rated,2
+1800219,Golden Junction 219,216,New York,"Plot 253, Brooklyn, New York",Brooklyn,-74.02857,40.736482,"Continental, Mediterranean, Italian",30,Dollar($),No,No,1,4.0,Green,Very Good,26
+1800220,The Palace 220,1,Mumbai,"Plot 379, Juhu, Mumbai",Juhu,72.843153,19.089301,Italian,825,Indian Rupees(Rs.),Yes,No,2,0.0,White,Not rated,1
+1800221,Fusion Lounge 221,1,Mumbai,"Plot 289, Lower Parel, Mumbai",Lower Parel,72.880719,19.047236,"Chinese, American, Bakery",1250,Indian Rupees(Rs.),No,No,2,3.7,Yellow,Good,331
+1800222,Velvet Palace 222,1,New Delhi,"Plot 114, Rajouri Garden, New Delhi",Rajouri Garden,77.244731,28.625116,Biryani,850,Indian Rupees(Rs.),Yes,Yes,2,3.2,Orange,Average,264
+1800223,Royal Grill 223,216,New York,"Plot 21, SoHo, New York",SoHo,-74.064153,40.715788,"North Indian, Mediterranean",25,Dollar($),No,No,1,0.0,White,Not rated,3
+1800224,Royal Corner 224,1,Hyderabad,"Plot 321, Jubilee Hills, Hyderabad",Jubilee Hills,78.469734,17.415442,"Bakery, Italian",455,Indian Rupees(Rs.),No,Yes,1,3.8,Yellow,Good,196
+1800225,Green Atelier 225,1,Kolkata,"Plot 138, Ballygunge, Kolkata",Ballygunge,88.370404,22.603132,"Desserts, Fast Food, American",260,Indian Rupees(Rs.),No,Yes,1,3.5,Yellow,Good,112
+1800226,Saffron Hub 226,1,Bengaluru,"Plot 27, Koramangala, Bengaluru",Koramangala,77.60843,12.954434,Desserts,1200,Indian Rupees(Rs.),No,No,2,3.6,Yellow,Good,17
+1800227,Artisan Cafe 227,1,Mumbai,"Plot 69, Andheri West, Mumbai",Andheri West,72.86371,19.049179,"Biryani, Italian",550,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,68
+1800228,Heritage Palace 228,1,Bengaluru,"Plot 415, Indiranagar, Bengaluru",Indiranagar,77.616313,12.951195,Desserts,740,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,3023
+1800229,Bistro Table 229,1,Hyderabad,"Plot 314, Gachibowli, Hyderabad",Gachibowli,78.471163,17.349686,"South Indian, Italian, Chinese",1080,Indian Rupees(Rs.),Yes,No,2,4.1,Green,Very Good,32
+1800230,Royal Palace 230,1,Pune,"Plot 141, Shivaji Nagar, Pune",Shivaji Nagar,73.866637,18.552254,"Seafood, Japanese, Desserts",400,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,80
+1800231,Green Terrace 231,1,Mumbai,"Plot 257, Lower Parel, Mumbai",Lower Parel,72.904444,19.063814,"Seafood, Cafe, Biryani",895,Indian Rupees(Rs.),No,Yes,2,4.0,Green,Very Good,309
+1800232,Heritage Cafe 232,1,Hyderabad,"Plot 54, Secunderabad, Hyderabad",Secunderabad,78.468345,17.363249,Cafe,420,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,3
+1800233,Urban Bazaar 233,1,Mumbai,"Plot 23, Juhu, Mumbai",Juhu,72.882064,19.086609,Mexican,1155,Indian Rupees(Rs.),Yes,Yes,2,3.7,Yellow,Good,46
+1800234,Velvet Tandoor 234,1,Kolkata,"Plot 359, Park Street, Kolkata",Park Street,88.340488,22.638343,Italian,1720,Indian Rupees(Rs.),No,Yes,3,3.2,Orange,Average,39
+1800235,Green Palace 235,1,Bengaluru,"Plot 139, MG Road, Bengaluru",MG Road,77.585492,12.939964,"Thai, Mediterranean, Continental",1145,Indian Rupees(Rs.),No,Yes,2,4.5,Dark Green,Excellent,312
+1800236,Green Bowl 236,1,New Delhi,"Plot 436, Rajouri Garden, New Delhi",Rajouri Garden,77.138214,28.537069,Japanese,1990,Indian Rupees(Rs.),Yes,No,3,4.5,Dark Green,Excellent,196
+1800237,Royal Junction 237,1,Hyderabad,"Plot 366, Madhapur, Hyderabad",Madhapur,78.499834,17.483506,"Italian, American",1085,Indian Rupees(Rs.),No,No,2,3.2,Orange,Average,138
+1800238,The Kitchen 238,1,Bengaluru,"Plot 218, Jayanagar, Bengaluru",Jayanagar,77.663979,13.038975,"Desserts, South Indian",385,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,3
+1800239,Imperial Cantina 239,1,New Delhi,"Plot 448, Rajouri Garden, New Delhi",Rajouri Garden,77.260163,28.639143,"Chinese, Italian",1775,Indian Rupees(Rs.),No,Yes,3,3.3,Orange,Average,142
+1800240,Heritage Bowl 240,1,New Delhi,"Plot 231, Hauz Khas, New Delhi",Hauz Khas,77.241774,28.663638,Continental,490,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,300
+1800241,Urban Tandoor 241,215,London,"Plot 122, Kensington, London",Kensington,-0.081749,51.541316,"Desserts, Mexican, Italian",75,Pounds(£),Yes,No,3,4.0,Green,Very Good,554
+1800242,Royal Grill 242,1,Chennai,"Plot 364, T. Nagar, Chennai",T. Nagar,80.291514,13.074599,"Mughlai, Thai",1460,Indian Rupees(Rs.),No,No,3,4.2,Green,Very Good,60
+1800243,The House 243,1,New Delhi,"Plot 109, Hauz Khas, New Delhi",Hauz Khas,77.221486,28.65155,"Italian, Chinese",750,Indian Rupees(Rs.),No,Yes,2,3.1,Orange,Average,32
+1800244,Saffron Tandoor 244,1,Pune,"Plot 304, Viman Nagar, Pune",Viman Nagar,73.852774,18.466488,"Mughlai, Cafe",360,Indian Rupees(Rs.),No,No,1,4.0,Green,Very Good,65
+1800245,Copper Atelier 245,1,Hyderabad,"Plot 42, Madhapur, Hyderabad",Madhapur,78.477376,17.399159,Chinese,3370,Indian Rupees(Rs.),Yes,No,4,0.0,White,Not rated,3
+1800246,Little House 246,1,Kolkata,"Plot 424, Salt Lake, Kolkata",Salt Lake,88.356496,22.563755,Japanese,265,Indian Rupees(Rs.),No,Yes,1,4.3,Green,Very Good,843
+1800247,Blue Grill 247,1,Mumbai,"Plot 120, Andheri West, Mumbai",Andheri West,72.9031,19.10578,Chinese,1360,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,224
+1800248,Heritage Table 248,1,New Delhi,"Plot 37, Saket, New Delhi",Saket,77.206842,28.616646,"Cafe, Bakery",385,Indian Rupees(Rs.),No,No,1,4.5,Dark Green,Excellent,299
+1800249,Green Bowl 249,1,New Delhi,"Plot 50, Khan Market, New Delhi",Khan Market,77.146877,28.59391,Chinese,530,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,0
+1800250,Little Courtyard 250,1,Hyderabad,"Plot 155, Jubilee Hills, Hyderabad",Jubilee Hills,78.459908,17.407579,North Indian,1035,Indian Rupees(Rs.),Yes,Yes,2,3.5,Yellow,Good,141
+1800251,Grand Plate 251,1,Pune,"Plot 236, Shivaji Nagar, Pune",Shivaji Nagar,73.893523,18.48948,"Pizza, Street Food",1960,Indian Rupees(Rs.),No,No,3,3.6,Yellow,Good,96
+1800252,Grand Palace 252,214,Dubai,"Plot 328, Downtown Dubai, Dubai",Downtown Dubai,55.279107,25.251573,"Italian, Mughlai, Street Food",580,Emirati Diram(AED),Yes,No,4,4.7,Dark Green,Excellent,233
+1800253,Imperial Junction 253,1,Kolkata,"Plot 343, New Town, Kolkata",New Town,88.385715,22.597768,"Desserts, Chinese, Mughlai",435,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,1
+1800254,Bistro Atelier 254,1,Chennai,"Plot 35, Velachery, Chennai",Velachery,80.209996,13.04418,Italian,2445,Indian Rupees(Rs.),No,Yes,4,0.0,White,Not rated,1
+1800255,Velvet Lounge 255,1,Kolkata,"Plot 433, Camac Street, Kolkata",Camac Street,88.383554,22.550436,"Mediterranean, American",895,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,138
+1800256,Metro Lounge 256,1,New Delhi,"Plot 257, Saket, New Delhi",Saket,77.184526,28.586259,"Mediterranean, American",385,Indian Rupees(Rs.),No,Yes,1,3.5,Yellow,Good,86
+1800257,Green Bowl 257,1,Pune,"Plot 421, Baner, Pune",Baner,73.880087,18.536866,North Indian,355,Indian Rupees(Rs.),No,Yes,1,3.8,Yellow,Good,129
+1800258,Copper Lounge 258,1,Kolkata,"Plot 246, Camac Street, Kolkata",Camac Street,88.412445,22.569073,South Indian,725,Indian Rupees(Rs.),No,No,2,3.6,Yellow,Good,116
+1800259,Imperial Terrace 259,1,New Delhi,"Plot 311, Rajouri Garden, New Delhi",Rajouri Garden,77.192407,28.590346,Mediterranean,880,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,80
+1800260,Little Junction 260,1,New Delhi,"Plot 132, Khan Market, New Delhi",Khan Market,77.235522,28.607671,"Biryani, Bakery",3375,Indian Rupees(Rs.),No,No,4,3.9,Yellow,Good,272
+1800261,Blue Kitchen 261,1,Mumbai,"Plot 123, Juhu, Mumbai",Juhu,72.910064,19.116941,"South Indian, Mughlai, North Indian",815,Indian Rupees(Rs.),No,Yes,2,3.4,Orange,Average,147
+1800262,Metro Tandoor 262,1,Hyderabad,"Plot 167, Madhapur, Hyderabad",Madhapur,78.453616,17.320165,Chinese,3030,Indian Rupees(Rs.),Yes,No,4,0.0,White,Not rated,1
+1800263,Chef's Bowl 263,215,London,"Plot 336, Camden, London",Camden,-0.1793,51.532477,"North Indian, Pizza, Mexican",160,Pounds(£),Yes,No,4,4.2,Green,Very Good,409
+1800264,Coastal Atelier 264,1,Bengaluru,"Plot 79, Koramangala, Bengaluru",Koramangala,77.608718,12.96814,Japanese,1045,Indian Rupees(Rs.),No,No,2,3.8,Yellow,Good,147
+1800265,Royal Grill 265,1,Bengaluru,"Plot 148, MG Road, Bengaluru",MG Road,77.592369,13.014719,"Italian, Continental",1120,Indian Rupees(Rs.),No,Yes,2,4.8,Dark Green,Excellent,200
+1800266,Blue Table 266,1,Hyderabad,"Plot 418, Gachibowli, Hyderabad",Gachibowli,78.481868,17.405235,"Continental, Bakery, Desserts",400,Indian Rupees(Rs.),No,Yes,1,4.9,Dark Green,Excellent,577
+1800267,Bistro Cantina 267,1,New Delhi,"Plot 68, Hauz Khas, New Delhi",Hauz Khas,77.196807,28.566517,"Fast Food, Chinese, Seafood",400,Indian Rupees(Rs.),No,No,1,4.4,Green,Very Good,35
+1800268,Green Cantina 268,1,New Delhi,"Plot 262, Karol Bagh, New Delhi",Karol Bagh,77.2287,28.624927,Mughlai,385,Indian Rupees(Rs.),No,Yes,1,3.1,Orange,Average,106
+1800269,The Cafe 269,1,Bengaluru,"Plot 106, Indiranagar, Bengaluru",Indiranagar,77.60593,13.020832,North Indian,480,Indian Rupees(Rs.),No,Yes,1,3.1,Orange,Average,20
+1800270,Green Terrace 270,1,Mumbai,"Plot 127, Bandra West, Mumbai",Bandra West,72.829816,19.020053,"Healthy Food, South Indian, North Indian",445,Indian Rupees(Rs.),Yes,Yes,1,2.9,Orange,Average,25
+1800271,Grand Plate 271,214,Dubai,"Plot 121, Dubai Marina, Dubai",Dubai Marina,55.254149,25.289586,Desserts,45,Emirati Diram(AED),No,Yes,1,3.8,Yellow,Good,91
+1800272,Blue Junction 272,1,Mumbai,"Plot 89, Colaba, Mumbai",Colaba,72.905353,19.107093,"Fast Food, Cafe",2535,Indian Rupees(Rs.),No,No,3,4.5,Dark Green,Excellent,305
+1800273,Velvet House 273,1,Pune,"Plot 300, Viman Nagar, Pune",Viman Nagar,73.827376,18.509748,Mexican,1005,Indian Rupees(Rs.),No,No,2,3.5,Yellow,Good,982
+1800274,Imperial Terrace 274,1,Mumbai,"Plot 341, Andheri West, Mumbai",Andheri West,72.807602,19.110588,"Biryani, Continental, South Indian",2600,Indian Rupees(Rs.),Yes,No,3,3.6,Yellow,Good,42
+1800275,Metro Tandoor 275,1,Hyderabad,"Plot 202, Banjara Hills, Hyderabad",Banjara Hills,78.494379,17.33027,Mughlai,2610,Indian Rupees(Rs.),Yes,No,4,4.4,Green,Very Good,249
+1800276,Artisan Lounge 276,1,Hyderabad,"Plot 338, Madhapur, Hyderabad",Madhapur,78.46493,17.356793,"Italian, Mughlai",410,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,69
+1800277,Saffron Bazaar 277,1,Kolkata,"Plot 307, New Town, Kolkata",New Town,88.372762,22.528734,Bakery,840,Indian Rupees(Rs.),No,Yes,2,3.4,Orange,Average,289
+1800278,Velvet Palace 278,1,Chennai,"Plot 318, T. Nagar, Chennai",T. Nagar,80.276683,13.142999,"Cafe, Mexican",1560,Indian Rupees(Rs.),No,Yes,3,3.2,Orange,Average,36
+1800279,Saffron Kitchen 279,1,Kolkata,"Plot 64, Camac Street, Kolkata",Camac Street,88.370774,22.566687,"Chinese, Continental, Desserts",1815,Indian Rupees(Rs.),No,No,3,3.9,Yellow,Good,144
+1800280,Fusion Grill 280,214,Dubai,"Plot 226, Jumeirah, Dubai",Jumeirah,55.265573,25.171108,"Continental, North Indian",125,Emirati Diram(AED),Yes,Yes,2,4.0,Green,Very Good,201
+1800281,Urban Bowl 281,1,Bengaluru,"Plot 24, MG Road, Bengaluru",MG Road,77.615206,12.996571,Thai,470,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,83
+1800282,Coastal Hub 282,1,New Delhi,"Plot 90, Hauz Khas, New Delhi",Hauz Khas,77.20339,28.608394,"American, Mughlai",2965,Indian Rupees(Rs.),No,No,4,4.5,Dark Green,Excellent,210
+1800283,Chef's Lounge 283,1,New Delhi,"Plot 52, Khan Market, New Delhi",Khan Market,77.148931,28.585261,"Japanese, Chinese, North Indian",680,Indian Rupees(Rs.),No,Yes,2,4.0,Green,Very Good,114
+1800284,Royal Tandoor 284,1,New Delhi,"Plot 124, Karol Bagh, New Delhi",Karol Bagh,77.196691,28.678664,"Chinese, Bakery, Street Food",1425,Indian Rupees(Rs.),Yes,No,3,3.6,Yellow,Good,61
+1800285,Imperial Bowl 285,1,Hyderabad,"Plot 400, Banjara Hills, Hyderabad",Banjara Hills,78.464104,17.359325,Healthy Food,695,Indian Rupees(Rs.),Yes,Yes,2,3.7,Yellow,Good,45
+1800286,Green Corner 286,1,Hyderabad,"Plot 442, Banjara Hills, Hyderabad",Banjara Hills,78.449853,17.382504,Street Food,1240,Indian Rupees(Rs.),Yes,No,3,3.8,Yellow,Good,162
+1800287,The Atelier 287,1,Bengaluru,"Plot 307, Jayanagar, Bengaluru",Jayanagar,77.664405,12.974901,Seafood,400,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,134
+1800288,Copper Corner 288,1,New Delhi,"Plot 22, Connaught Place, New Delhi",Connaught Place,77.162522,28.567292,American,1520,Indian Rupees(Rs.),No,No,3,4.2,Green,Very Good,440
+1800289,The Hub 289,184,Singapore,"Plot 420, Chinatown, Singapore",Chinatown,103.793683,1.321205,"Fast Food, North Indian, South Indian",115,Dollar($),No,Yes,3,4.9,Dark Green,Excellent,246
+1800290,Metro Palace 290,215,London,"Plot 120, Soho, London",Soho,-0.053341,51.481735,"North Indian, Chinese",60,Pounds(£),No,Yes,2,3.9,Yellow,Good,61
+1800291,Grand Bowl 291,184,Singapore,"Plot 205, Chinatown, Singapore",Chinatown,103.810794,1.400735,Continental,40,Dollar($),No,Yes,1,3.6,Yellow,Good,97
+1800292,Green Bazaar 292,1,Kolkata,"Plot 152, Camac Street, Kolkata",Camac Street,88.350374,22.632769,"Continental, Bakery, North Indian",365,Indian Rupees(Rs.),No,No,1,4.1,Green,Very Good,454
+1800293,Saffron Bazaar 293,1,Bengaluru,"Plot 446, Indiranagar, Bengaluru",Indiranagar,77.615585,13.014626,North Indian,1210,Indian Rupees(Rs.),Yes,Yes,2,3.4,Orange,Average,35
+1800294,Green Terrace 294,214,Dubai,"Plot 322, Deira, Dubai",Deira,55.288328,25.212337,North Indian,95,Emirati Diram(AED),No,No,2,4.2,Green,Very Good,30
+1800295,Chef's Plate 295,1,Hyderabad,"Plot 102, Jubilee Hills, Hyderabad",Jubilee Hills,78.525868,17.395213,"Chinese, Desserts",675,Indian Rupees(Rs.),No,Yes,2,3.7,Yellow,Good,34
+1800296,Metro Terrace 296,1,Chennai,"Plot 74, T. Nagar, Chennai",T. Nagar,80.257159,13.09648,Continental,320,Indian Rupees(Rs.),No,No,1,3.4,Orange,Average,64
+1800297,Copper House 297,1,New Delhi,"Plot 350, Rajouri Garden, New Delhi",Rajouri Garden,77.223485,28.609336,"Cafe, South Indian",480,Indian Rupees(Rs.),No,No,1,4.4,Green,Very Good,153
+1800298,Coastal Junction 298,1,Hyderabad,"Plot 136, Gachibowli, Hyderabad",Gachibowli,78.487059,17.364185,"Chinese, Cafe, North Indian",1315,Indian Rupees(Rs.),Yes,No,3,4.0,Green,Very Good,137
+1800299,Imperial Plate 299,1,New Delhi,"Plot 12, Hauz Khas, New Delhi",Hauz Khas,77.314832,28.580731,"Cafe, Fast Food",355,Indian Rupees(Rs.),Yes,Yes,1,3.9,Yellow,Good,24
+1800300,Golden Plate 300,1,Kolkata,"Plot 332, Ballygunge, Kolkata",Ballygunge,88.384107,22.608354,North Indian,435,Indian Rupees(Rs.),No,Yes,1,3.6,Yellow,Good,68
+1800301,Bistro Cantina 301,214,Dubai,"Plot 303, Downtown Dubai, Dubai",Downtown Dubai,55.28505,25.125869,"Continental, Cafe",60,Emirati Diram(AED),No,No,1,3.5,Yellow,Good,66
+1800302,Grand Cantina 302,1,New Delhi,"Plot 207, Hauz Khas, New Delhi",Hauz Khas,77.188127,28.60096,"Fast Food, Thai, Italian",660,Indian Rupees(Rs.),No,No,2,4.6,Dark Green,Excellent,479
+1800303,The Cafe 303,1,Pune,"Plot 448, Baner, Pune",Baner,73.810347,18.503865,"Italian, Street Food, Chinese",405,Indian Rupees(Rs.),No,No,1,4.4,Green,Very Good,217
+1800304,Spice Pavilion 304,1,Bengaluru,"Plot 340, Whitefield, Bengaluru",Whitefield,77.60336,12.930933,Desserts,1005,Indian Rupees(Rs.),Yes,Yes,2,4.5,Dark Green,Excellent,180
+1800305,Grand Cantina 305,1,Bengaluru,"Plot 350, MG Road, Bengaluru",MG Road,77.535183,12.969658,Italian,910,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not rated,2
+1800306,Imperial Tandoor 306,214,Dubai,"Plot 390, Jumeirah, Dubai",Jumeirah,55.22104,25.231587,"Fast Food, Continental",215,Emirati Diram(AED),No,No,3,3.2,Orange,Average,138
+1800307,Artisan Courtyard 307,1,New Delhi,"Plot 113, Connaught Place, New Delhi",Connaught Place,77.194198,28.643576,"Desserts, Cafe, Italian",2885,Indian Rupees(Rs.),No,Yes,4,0.0,White,Not rated,1
+1800308,Fusion Corner 308,1,Pune,"Plot 103, Koregaon Park, Pune",Koregaon Park,73.829798,18.520636,"Mughlai, North Indian",1085,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,190
+1800309,Coastal Courtyard 309,1,Hyderabad,"Plot 357, Banjara Hills, Hyderabad",Banjara Hills,78.505547,17.419516,"Chinese, Cafe, Mexican",470,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,2
+1800310,Fusion Hub 310,214,Dubai,"Plot 201, Deira, Dubai",Deira,55.278349,25.218426,"Thai, Biryani",205,Emirati Diram(AED),No,No,3,3.8,Yellow,Good,659
+1800311,Saffron Table 311,1,New Delhi,"Plot 307, Karol Bagh, New Delhi",Karol Bagh,77.160943,28.625221,"Pizza, Biryani, Mughlai",505,Indian Rupees(Rs.),No,Yes,1,4.4,Green,Very Good,373
+1800312,Saffron Garden 312,1,Bengaluru,"Plot 126, Jayanagar, Bengaluru",Jayanagar,77.588673,12.962417,"South Indian, Desserts",605,Indian Rupees(Rs.),No,No,1,3.2,Orange,Average,113
+1800313,The Palace 313,1,Mumbai,"Plot 200, Bandra West, Mumbai",Bandra West,72.869434,19.034444,"North Indian, Cafe",910,Indian Rupees(Rs.),Yes,Yes,2,0.0,White,Not rated,1
+1800314,Grand Hub 314,1,Mumbai,"Plot 58, Bandra West, Mumbai",Bandra West,72.90187,19.03727,Italian,1335,Indian Rupees(Rs.),No,Yes,2,3.7,Yellow,Good,378
+1800315,Fusion Kitchen 315,1,Hyderabad,"Plot 386, Banjara Hills, Hyderabad",Banjara Hills,78.462604,17.361286,"Desserts, North Indian, Bakery",1000,Indian Rupees(Rs.),No,No,2,4.1,Green,Very Good,75
+1800316,Grand Hub 316,1,Pune,"Plot 350, Viman Nagar, Pune",Viman Nagar,73.749144,18.524534,North Indian,2065,Indian Rupees(Rs.),Yes,No,3,4.1,Green,Very Good,228
+1800317,Metro Table 317,1,Bengaluru,"Plot 230, Jayanagar, Bengaluru",Jayanagar,77.577901,12.886258,"South Indian, Biryani, Desserts",1190,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,243
+1800318,Little Table 318,1,New Delhi,"Plot 347, Saket, New Delhi",Saket,77.239405,28.640399,"Continental, Fast Food, Cafe",895,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,48
+1800319,Golden Bowl 319,1,Kolkata,"Plot 269, Salt Lake, Kolkata",Salt Lake,88.433585,22.576016,"Italian, Thai",305,Indian Rupees(Rs.),No,No,1,3.2,Orange,Average,80
+1800320,Urban Palace 320,1,Mumbai,"Plot 368, Andheri West, Mumbai",Andheri West,72.858807,19.089599,North Indian,1190,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,42
+1800321,Royal Plate 321,1,Hyderabad,"Plot 334, Secunderabad, Hyderabad",Secunderabad,78.539883,17.363809,Mediterranean,850,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,105
+1800322,Coastal Cantina 322,1,Pune,"Plot 416, Viman Nagar, Pune",Viman Nagar,73.861792,18.504718,South Indian,300,Indian Rupees(Rs.),No,Yes,1,3.9,Yellow,Good,68
+1800323,Bistro Garden 323,1,Hyderabad,"Plot 449, Secunderabad, Hyderabad",Secunderabad,78.55155,17.412834,Street Food,440,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,231
+1800324,Urban Junction 324,1,Bengaluru,"Plot 100, Koramangala, Bengaluru",Koramangala,77.598132,13.028094,"Fast Food, North Indian",1210,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,226
+1800325,Fusion Tandoor 325,1,Bengaluru,"Plot 139, Jayanagar, Bengaluru",Jayanagar,77.619667,12.984235,Fast Food,1050,Indian Rupees(Rs.),No,No,2,4.1,Green,Very Good,260
+1800326,Spice Atelier 326,1,New Delhi,"Plot 78, Saket, New Delhi",Saket,77.223926,28.63321,"Bakery, Italian, Biryani",1565,Indian Rupees(Rs.),No,Yes,3,0.0,White,Not rated,3
+1800327,Grand Hub 327,214,Dubai,"Plot 48, Jumeirah, Dubai",Jumeirah,55.310332,25.213449,"Italian, Chinese",100,Emirati Diram(AED),No,Yes,2,3.6,Yellow,Good,108
+1800328,Artisan Grill 328,216,New York,"Plot 204, SoHo, New York",SoHo,-74.015474,40.711129,Desserts,100,Dollar($),No,No,3,3.5,Yellow,Good,19
+1800329,Grand Terrace 329,1,Pune,"Plot 388, Viman Nagar, Pune",Viman Nagar,73.919173,18.470368,"Continental, Fast Food",795,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,243
+1800330,Spice Terrace 330,214,Dubai,"Plot 229, Business Bay, Dubai",Business Bay,55.2778,25.260831,"Fast Food, Italian, South Indian",65,Emirati Diram(AED),No,Yes,1,3.7,Yellow,Good,83
+1800331,Urban Table 331,1,Mumbai,"Plot 368, Juhu, Mumbai",Juhu,72.823215,19.078379,"Seafood, Chinese",935,Indian Rupees(Rs.),Yes,Yes,2,4.3,Green,Very Good,74
+1800332,Coastal Junction 332,1,Chennai,"Plot 343, T. Nagar, Chennai",T. Nagar,80.255787,13.067039,"Chinese, Italian",1535,Indian Rupees(Rs.),Yes,Yes,3,3.7,Yellow,Good,67
+1800333,Bistro Plate 333,1,Hyderabad,"Plot 286, Madhapur, Hyderabad",Madhapur,78.485308,17.38439,Cafe,1770,Indian Rupees(Rs.),Yes,No,3,0.0,White,Not rated,3
+1800334,Velvet Grill 334,1,Hyderabad,"Plot 45, Secunderabad, Hyderabad",Secunderabad,78.463935,17.411533,"Biryani, Mughlai",455,Indian Rupees(Rs.),No,No,1,2.9,Orange,Average,34
+1800335,Urban Pavilion 335,1,Chennai,"Plot 312, Adyar, Chennai",Adyar,80.277261,13.096826,"Italian, Fast Food",350,Indian Rupees(Rs.),No,Yes,1,3.7,Yellow,Good,85
+1800336,Green Bowl 336,1,Hyderabad,"Plot 253, Secunderabad, Hyderabad",Secunderabad,78.529111,17.376786,Japanese,3940,Indian Rupees(Rs.),Yes,Yes,4,4.3,Green,Very Good,75
+1800337,Golden Corner 337,215,London,"Plot 291, Soho, London",Soho,-0.124251,51.582571,"Mughlai, Cafe, Bakery",20,Pounds(£),No,Yes,1,3.2,Orange,Average,50
+1800338,Little Palace 338,1,New Delhi,"Plot 225, Connaught Place, New Delhi",Connaught Place,77.196793,28.629348,"Mughlai, South Indian",430,Indian Rupees(Rs.),No,No,1,3.3,Orange,Average,82
+1800339,Saffron Bowl 339,1,Bengaluru,"Plot 114, MG Road, Bengaluru",MG Road,77.521722,12.956001,"Bakery, Biryani, South Indian",510,Indian Rupees(Rs.),Yes,Yes,1,3.9,Yellow,Good,185
+1800340,Green Cantina 340,215,London,"Plot 364, Soho, London",Soho,-0.129397,51.446683,"Fast Food, Chinese",20,Pounds(£),No,No,1,4.2,Green,Very Good,218
+1800341,Fusion Bowl 341,1,Bengaluru,"Plot 28, Koramangala, Bengaluru",Koramangala,77.6552,12.939704,"Italian, Continental, Biryani",390,Indian Rupees(Rs.),No,Yes,1,3.3,Orange,Average,76
+1800342,Metro Garden 342,1,Mumbai,"Plot 192, Lower Parel, Mumbai",Lower Parel,72.907247,19.075115,South Indian,1425,Indian Rupees(Rs.),Yes,Yes,2,2.8,Orange,Average,115
+1800343,The Plate 343,1,Bengaluru,"Plot 16, MG Road, Bengaluru",MG Road,77.577516,12.980509,"Japanese, South Indian",3400,Indian Rupees(Rs.),Yes,No,4,4.5,Dark Green,Excellent,14
+1800344,Saffron Garden 344,1,Pune,"Plot 196, Kothrud, Pune",Kothrud,73.896137,18.540058,"Italian, North Indian",1005,Indian Rupees(Rs.),No,Yes,2,3.9,Yellow,Good,82
+1800345,Green Tandoor 345,1,Chennai,"Plot 64, Anna Nagar, Chennai",Anna Nagar,80.246995,13.062964,"Bakery, Street Food, North Indian",860,Indian Rupees(Rs.),No,Yes,2,4.0,Green,Very Good,176
+1800346,Bistro Pavilion 346,215,London,"Plot 380, Covent Garden, London",Covent Garden,-0.117029,51.478665,Fast Food,60,Pounds(£),No,Yes,2,0.0,White,Not rated,3
+1800347,Copper Courtyard 347,1,Hyderabad,"Plot 105, Banjara Hills, Hyderabad",Banjara Hills,78.524974,17.357814,Mexican,1630,Indian Rupees(Rs.),No,Yes,3,3.1,Orange,Average,237
+1800348,The Grill 348,1,New Delhi,"Plot 64, Saket, New Delhi",Saket,77.157506,28.649386,"Italian, Pizza",2640,Indian Rupees(Rs.),Yes,No,4,3.1,Orange,Average,289
+1800349,Imperial Plate 349,1,Mumbai,"Plot 11, Colaba, Mumbai",Colaba,72.913383,19.075895,Fast Food,435,Indian Rupees(Rs.),Yes,Yes,1,3.5,Yellow,Good,109
+1800350,Royal House 350,1,Pune,"Plot 161, Viman Nagar, Pune",Viman Nagar,73.849062,18.486227,"Thai, Continental",935,Indian Rupees(Rs.),Yes,No,2,4.7,Dark Green,Excellent,170
+1800351,Imperial Table 351,1,Chennai,"Plot 405, Adyar, Chennai",Adyar,80.300375,13.085149,Desserts,275,Indian Rupees(Rs.),No,No,1,0.0,White,Not rated,2
+1800352,Grand Palace 352,1,Mumbai,"Plot 361, Lower Parel, Mumbai",Lower Parel,72.888363,19.147063,"South Indian, Cafe",465,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,36
+1800353,Imperial Tandoor 353,1,New Delhi,"Plot 290, Saket, New Delhi",Saket,77.180421,28.61518,Japanese,3180,Indian Rupees(Rs.),Yes,No,4,4.4,Green,Very Good,874
+1800354,Blue House 354,1,New Delhi,"Plot 27, Rajouri Garden, New Delhi",Rajouri Garden,77.23189,28.589127,Desserts,895,Indian Rupees(Rs.),Yes,Yes,2,4.4,Green,Very Good,235
+1800355,Heritage Hub 355,1,Chennai,"Plot 66, Nungambakkam, Chennai",Nungambakkam,80.222851,13.083157,"South Indian, Fast Food",840,Indian Rupees(Rs.),Yes,No,2,3.6,Yellow,Good,303
+1800356,Urban Cafe 356,1,Bengaluru,"Plot 427, HSR Layout, Bengaluru",HSR Layout,77.594675,12.944979,"Seafood, Cafe, Street Food",1155,Indian Rupees(Rs.),Yes,No,2,3.5,Yellow,Good,13
+1800357,Green Grill 357,1,New Delhi,"Plot 149, Hauz Khas, New Delhi",Hauz Khas,77.177319,28.620088,Bakery,410,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,41
+1800358,Golden Bowl 358,1,New Delhi,"Plot 315, Hauz Khas, New Delhi",Hauz Khas,77.148072,28.662673,"Cafe, North Indian",1145,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,150
+1800359,Little Tandoor 359,1,Bengaluru,"Plot 74, Whitefield, Bengaluru",Whitefield,77.606066,12.989499,"Cafe, Chinese",1240,Indian Rupees(Rs.),Yes,Yes,2,3.6,Yellow,Good,44
+1800360,Green Hub 360,1,Chennai,"Plot 321, Adyar, Chennai",Adyar,80.235682,13.031262,Cafe,1735,Indian Rupees(Rs.),No,No,3,3.6,Yellow,Good,51
+1800361,Saffron Tandoor 361,1,Mumbai,"Plot 296, Colaba, Mumbai",Colaba,72.808495,19.108398,"Biryani, Fast Food",4810,Indian Rupees(Rs.),Yes,No,4,4.5,Dark Green,Excellent,43
+1800362,Artisan Cantina 362,1,Kolkata,"Plot 372, Salt Lake, Kolkata",Salt Lake,88.33301,22.564246,Thai,1855,Indian Rupees(Rs.),Yes,No,3,4.4,Green,Very Good,209
+1800363,Royal Corner 363,1,Hyderabad,"Plot 301, Banjara Hills, Hyderabad",Banjara Hills,78.456043,17.396371,Mughlai,475,Indian Rupees(Rs.),No,No,1,3.1,Orange,Average,19
+1800364,Velvet Courtyard 364,1,New Delhi,"Plot 123, Connaught Place, New Delhi",Connaught Place,77.227606,28.6313,"South Indian, Healthy Food",860,Indian Rupees(Rs.),No,Yes,2,3.5,Yellow,Good,178
+1800365,Golden Palace 365,1,Bengaluru,"Plot 156, Koramangala, Bengaluru",Koramangala,77.579197,12.955119,"Cafe, Chinese",570,Indian Rupees(Rs.),No,No,1,3.3,Orange,Average,216
+1800366,The Cafe 366,216,New York,"Plot 15, Manhattan, New York",Manhattan,-73.921038,40.724663,"Desserts, Japanese",35,Dollar($),No,No,1,4.1,Green,Very Good,467
+1800367,Golden Cantina 367,1,Pune,"Plot 219, Baner, Pune",Baner,73.903985,18.509508,Mexican,500,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,499
+1800368,Spice Table 368,1,Kolkata,"Plot 292, Salt Lake, Kolkata",Salt Lake,88.340979,22.519169,"North Indian, Continental",1200,Indian Rupees(Rs.),No,No,3,4.1,Green,Very Good,201
+1800369,Little Grill 369,1,New Delhi,"Plot 411, Khan Market, New Delhi",Khan Market,77.240233,28.64175,Japanese,1375,Indian Rupees(Rs.),No,Yes,3,3.6,Yellow,Good,35
+1800370,Green Tandoor 370,1,New Delhi,"Plot 286, Khan Market, New Delhi",Khan Market,77.219366,28.594132,"Pizza, North Indian",385,Indian Rupees(Rs.),No,No,1,3.6,Yellow,Good,67
+1800371,Green Lounge 371,1,Mumbai,"Plot 215, Powai, Mumbai",Powai,72.947516,19.08621,Seafood,665,Indian Rupees(Rs.),No,Yes,1,3.4,Orange,Average,102
+1800372,Artisan Garden 372,214,Dubai,"Plot 204, Deira, Dubai",Deira,55.259718,25.253385,"Japanese, Bakery",60,Emirati Diram(AED),No,Yes,1,3.1,Orange,Average,61
+1800373,Metro Pavilion 373,1,Hyderabad,"Plot 191, Banjara Hills, Hyderabad",Banjara Hills,78.43004,17.335209,"Italian, Thai",330,Indian Rupees(Rs.),No,No,1,4.2,Green,Very Good,119
+1800374,Little Courtyard 374,1,Chennai,"Plot 69, Nungambakkam, Chennai",Nungambakkam,80.311151,13.090969,"North Indian, American",850,Indian Rupees(Rs.),No,Yes,2,4.4,Green,Very Good,38
+1800375,Green Lounge 375,1,Mumbai,"Plot 128, Lower Parel, Mumbai",Lower Parel,72.910703,19.033623,Biryani,1920,Indian Rupees(Rs.),Yes,No,3,4.4,Green,Very Good,1608
+1800376,Spice Cantina 376,216,New York,"Plot 272, Manhattan, New York",Manhattan,-74.038849,40.748458,Fast Food,90,Dollar($),Yes,No,3,4.3,Green,Very Good,163
+1800377,Green Corner 377,214,Dubai,"Plot 131, Deira, Dubai",Deira,55.316158,25.203609,"Cafe, Mughlai",305,Emirati Diram(AED),No,Yes,3,4.5,Dark Green,Excellent,353
+1800378,Artisan Plate 378,1,New Delhi,"Plot 252, Rajouri Garden, New Delhi",Rajouri Garden,77.204097,28.57669,"South Indian, Continental, Desserts",670,Indian Rupees(Rs.),No,No,2,3.6,Yellow,Good,140
+1800379,Golden Pavilion 379,1,Pune,"Plot 249, Baner, Pune",Baner,73.822202,18.551434,Biryani,715,Indian Rupees(Rs.),No,No,2,3.5,Yellow,Good,39
+1800380,Spice Tandoor 380,1,Hyderabad,"Plot 304, Madhapur, Hyderabad",Madhapur,78.46764,17.37774,"Street Food, North Indian",380,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,3
+1800381,Imperial Lounge 381,1,Mumbai,"Plot 205, Bandra West, Mumbai",Bandra West,72.834813,19.058029,"Japanese, Cafe",940,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,116
+1800382,Blue Plate 382,1,Hyderabad,"Plot 402, Banjara Hills, Hyderabad",Banjara Hills,78.509111,17.408744,"Japanese, Chinese, Street Food",615,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,144
+1800383,Metro Hub 383,1,Pune,"Plot 86, Kothrud, Pune",Kothrud,73.779352,18.4891,"Continental, Desserts",1330,Indian Rupees(Rs.),No,No,3,4.7,Dark Green,Excellent,568
+1800384,Grand Plate 384,1,Hyderabad,"Plot 406, Secunderabad, Hyderabad",Secunderabad,78.506318,17.379469,Street Food,1690,Indian Rupees(Rs.),Yes,No,3,4.7,Dark Green,Excellent,2367
+1800385,Green Bowl 385,214,Dubai,"Plot 248, Jumeirah, Dubai",Jumeirah,55.317739,25.222619,Street Food,120,Emirati Diram(AED),No,No,2,0.0,White,Not rated,0
+1800386,Coastal Hub 386,1,Hyderabad,"Plot 448, Madhapur, Hyderabad",Madhapur,78.457098,17.368393,Fast Food,2115,Indian Rupees(Rs.),Yes,Yes,3,3.7,Yellow,Good,244
+1800387,Bistro Terrace 387,214,Dubai,"Plot 23, Business Bay, Dubai",Business Bay,55.303514,25.210762,"Italian, Seafood, Biryani",195,Emirati Diram(AED),No,No,3,4.1,Green,Very Good,138
+1800388,Urban Table 388,1,Kolkata,"Plot 152, New Town, Kolkata",New Town,88.380334,22.580631,Fast Food,3620,Indian Rupees(Rs.),No,Yes,4,4.0,Green,Very Good,145
+1800389,Green Cafe 389,1,New Delhi,"Plot 376, Rajouri Garden, New Delhi",Rajouri Garden,77.149973,28.637091,North Indian,3830,Indian Rupees(Rs.),No,No,4,4.9,Dark Green,Excellent,38
+1800390,Spice Hub 390,1,Kolkata,"Plot 238, New Town, Kolkata",New Town,88.281651,22.572297,"Fast Food, North Indian",780,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,25
+1800391,Copper Cafe 391,1,Chennai,"Plot 401, Adyar, Chennai",Adyar,80.28447,13.084247,"Desserts, Mexican, Mughlai",295,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,156
+1800392,Green Corner 392,1,Hyderabad,"Plot 119, Gachibowli, Hyderabad",Gachibowli,78.497816,17.381658,"Mughlai, Mexican",455,Indian Rupees(Rs.),No,Yes,1,2.9,Orange,Average,99
+1800393,Blue Courtyard 393,1,New Delhi,"Plot 398, Hauz Khas, New Delhi",Hauz Khas,77.195709,28.680238,"Mexican, Mughlai",390,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,78
+1800394,Urban Palace 394,1,Mumbai,"Plot 56, Andheri West, Mumbai",Andheri West,72.863804,19.084705,Seafood,1100,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,346
+1800395,Chef's House 395,216,New York,"Plot 216, East Village, New York",East Village,-74.115617,40.743151,"Pizza, Seafood",25,Dollar($),No,No,1,3.7,Yellow,Good,247
+1800396,Royal Garden 396,1,New Delhi,"Plot 58, Rajouri Garden, New Delhi",Rajouri Garden,77.149134,28.620735,"Cafe, Mexican",1365,Indian Rupees(Rs.),Yes,No,3,3.1,Orange,Average,120
+1800397,Golden Palace 397,1,Hyderabad,"Plot 79, Gachibowli, Hyderabad",Gachibowli,78.526331,17.411799,Italian,465,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,1
+1800398,Bistro Atelier 398,214,Dubai,"Plot 247, Business Bay, Dubai",Business Bay,55.240267,25.244997,"Mexican, North Indian",190,Emirati Diram(AED),No,No,3,0.0,White,Not rated,0
+1800399,Green Corner 399,1,New Delhi,"Plot 398, Connaught Place, New Delhi",Connaught Place,77.26682,28.596851,"Biryani, Bakery, Italian",530,Indian Rupees(Rs.),No,Yes,1,3.7,Yellow,Good,403
+1800400,Spice Cantina 400,214,Dubai,"Plot 291, Deira, Dubai",Deira,55.252677,25.163365,Street Food,60,Emirati Diram(AED),No,No,1,3.7,Yellow,Good,76
+1800401,Artisan House 401,1,Mumbai,"Plot 83, Andheri West, Mumbai",Andheri West,72.884887,19.155543,South Indian,1330,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,43
+1800402,Saffron Pavilion 402,1,Pune,"Plot 388, Koregaon Park, Pune",Koregaon Park,73.873027,18.586626,Desserts,630,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,91
+1800403,Velvet Palace 403,1,New Delhi,"Plot 447, Connaught Place, New Delhi",Connaught Place,77.226768,28.547737,"Fast Food, Street Food",450,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,2
+1800404,Bistro Tandoor 404,216,New York,"Plot 176, Midtown, New York",Midtown,-74.055934,40.711587,Biryani,60,Dollar($),No,Yes,2,4.4,Green,Very Good,314
+1800405,Artisan Lounge 405,216,New York,"Plot 229, East Village, New York",East Village,-74.056912,40.7355,"Thai, Continental, Cafe",70,Dollar($),No,No,2,4.0,Green,Very Good,79
+1800406,Heritage Palace 406,1,Pune,"Plot 440, Shivaji Nagar, Pune",Shivaji Nagar,73.927323,18.536526,"Mughlai, North Indian",665,Indian Rupees(Rs.),Yes,Yes,2,4.4,Green,Very Good,550
+1800407,Spice Garden 407,215,London,"Plot 135, Camden, London",Camden,-0.100212,51.505105,"Chinese, Mediterranean, Fast Food",50,Pounds(£),Yes,Yes,2,3.8,Yellow,Good,100
+1800408,Grand Table 408,1,Mumbai,"Plot 383, Powai, Mumbai",Powai,72.879499,19.091909,"Pizza, Continental",1045,Indian Rupees(Rs.),Yes,Yes,2,3.4,Orange,Average,188
+1800409,The Corner 409,1,Mumbai,"Plot 109, Andheri West, Mumbai",Andheri West,72.872326,19.096102,"Japanese, Seafood",1055,Indian Rupees(Rs.),Yes,Yes,2,4.9,Dark Green,Excellent,80
+1800410,Spice Hub 410,1,Mumbai,"Plot 40, Colaba, Mumbai",Colaba,72.898394,19.107352,Fast Food,2195,Indian Rupees(Rs.),No,No,3,0.0,White,Not rated,0
+1800411,Spice Table 411,1,New Delhi,"Plot 281, Hauz Khas, New Delhi",Hauz Khas,77.144612,28.635287,Japanese,760,Indian Rupees(Rs.),No,No,2,0.0,White,Not rated,0
+1800412,Fusion Kitchen 412,1,Hyderabad,"Plot 171, Banjara Hills, Hyderabad",Banjara Hills,78.501637,17.321714,"Chinese, Continental",480,Indian Rupees(Rs.),No,Yes,1,4.4,Green,Very Good,171
+1800413,Royal Cantina 413,1,Hyderabad,"Plot 39, Madhapur, Hyderabad",Madhapur,78.490936,17.382025,"South Indian, Street Food, Cafe",480,Indian Rupees(Rs.),Yes,Yes,1,3.4,Orange,Average,25
+1800414,Bistro Hub 414,1,Mumbai,"Plot 90, Colaba, Mumbai",Colaba,72.902354,19.07335,Italian,1260,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,202
+1800415,Urban Bazaar 415,1,Bengaluru,"Plot 134, Jayanagar, Bengaluru",Jayanagar,77.65107,12.979436,"Bakery, Biryani",1795,Indian Rupees(Rs.),No,No,3,3.5,Yellow,Good,26
+1800416,Royal Terrace 416,1,Bengaluru,"Plot 212, Koramangala, Bengaluru",Koramangala,77.621317,12.99626,Mediterranean,1065,Indian Rupees(Rs.),No,Yes,2,3.7,Yellow,Good,22
+1800417,Fusion Junction 417,1,Mumbai,"Plot 180, Bandra West, Mumbai",Bandra West,72.895152,19.029226,"South Indian, Pizza",1025,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not rated,2
+1800418,Artisan Corner 418,1,Pune,"Plot 276, Shivaji Nagar, Pune",Shivaji Nagar,73.88321,18.492146,"Italian, Bakery",1015,Indian Rupees(Rs.),Yes,Yes,2,4.2,Green,Very Good,138
+1800419,Metro Junction 419,1,Bengaluru,"Plot 24, Indiranagar, Bengaluru",Indiranagar,77.591227,13.041228,"Continental, Fast Food",530,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,0
+1800420,Blue Plate 420,1,Chennai,"Plot 234, Adyar, Chennai",Adyar,80.3282,13.100166,Continental,665,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,198
+1800421,Artisan Palace 421,1,New Delhi,"Plot 259, Karol Bagh, New Delhi",Karol Bagh,77.280813,28.5826,"Thai, Desserts",1460,Indian Rupees(Rs.),Yes,Yes,3,4.3,Green,Very Good,959
+1800422,Urban Pavilion 422,1,Pune,"Plot 167, Koregaon Park, Pune",Koregaon Park,73.83854,18.508674,Chinese,4035,Indian Rupees(Rs.),Yes,No,4,3.8,Yellow,Good,72
+1800423,Chef's Palace 423,215,London,"Plot 26, Shoreditch, London",Shoreditch,-0.041991,51.498021,"Italian, Seafood",15,Pounds(£),No,Yes,1,3.1,Orange,Average,26
+1800424,Blue Corner 424,1,New Delhi,"Plot 316, Khan Market, New Delhi",Khan Market,77.242051,28.64896,North Indian,1445,Indian Rupees(Rs.),No,No,3,0.0,White,Not rated,1
+1800425,Spice Corner 425,1,Bengaluru,"Plot 149, Koramangala, Bengaluru",Koramangala,77.543142,13.002816,"Desserts, Healthy Food",590,Indian Rupees(Rs.),No,No,1,4.5,Dark Green,Excellent,187
+1800426,The Terrace 426,1,Pune,"Plot 387, Shivaji Nagar, Pune",Shivaji Nagar,73.784581,18.496687,Desserts,685,Indian Rupees(Rs.),No,Yes,2,4.6,Dark Green,Excellent,1523
+1800427,Green Plate 427,214,Dubai,"Plot 174, Downtown Dubai, Dubai",Downtown Dubai,55.280831,25.239392,"Desserts, Continental",125,Emirati Diram(AED),No,Yes,2,4.7,Dark Green,Excellent,784
+1800428,Artisan Garden 428,214,Dubai,"Plot 266, Downtown Dubai, Dubai",Downtown Dubai,55.27935,25.264689,South Indian,475,Emirati Diram(AED),Yes,No,4,4.5,Dark Green,Excellent,30
+1800429,Blue Tandoor 429,214,Dubai,"Plot 353, Deira, Dubai",Deira,55.273109,25.212821,"Italian, Biryani",530,Emirati Diram(AED),Yes,No,4,3.9,Yellow,Good,115
+1800430,Blue Plate 430,1,Bengaluru,"Plot 63, Koramangala, Bengaluru",Koramangala,77.568396,12.937096,"Desserts, Cafe",1040,Indian Rupees(Rs.),Yes,No,2,3.4,Orange,Average,253
+1800431,Grand Corner 431,214,Dubai,"Plot 279, Deira, Dubai",Deira,55.313259,25.182907,"Italian, Fast Food",70,Emirati Diram(AED),No,Yes,1,4.3,Green,Very Good,127
+1800432,Velvet Atelier 432,214,Dubai,"Plot 395, Downtown Dubai, Dubai",Downtown Dubai,55.269749,25.194373,"Fast Food, Chinese, Bakery",45,Emirati Diram(AED),No,No,1,3.6,Yellow,Good,31
+1800433,Little Junction 433,1,New Delhi,"Plot 200, Connaught Place, New Delhi",Connaught Place,77.192037,28.612741,Mughlai,2800,Indian Rupees(Rs.),Yes,Yes,4,0.0,White,Not rated,1
+1800434,Velvet House 434,216,New York,"Plot 60, SoHo, New York",SoHo,-73.97357,40.72048,Seafood,55,Dollar($),No,No,2,3.5,Yellow,Good,107
+1800435,Artisan Courtyard 435,1,Bengaluru,"Plot 410, Indiranagar, Bengaluru",Indiranagar,77.587507,12.968828,"Chinese, Thai",960,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,20
+1800436,Metro Terrace 436,1,Kolkata,"Plot 217, Camac Street, Kolkata",Camac Street,88.373764,22.532189,"Desserts, Mughlai",1300,Indian Rupees(Rs.),Yes,No,3,3.7,Yellow,Good,39
+1800437,Velvet Table 437,1,Chennai,"Plot 277, Nungambakkam, Chennai",Nungambakkam,80.251088,13.117008,"Mughlai, Italian",965,Indian Rupees(Rs.),Yes,No,2,3.0,Orange,Average,53
+1800438,Copper Kitchen 438,184,Singapore,"Plot 299, Chinatown, Singapore",Chinatown,103.822538,1.394852,"Italian, Cafe",125,Dollar($),No,No,3,3.8,Yellow,Good,136
+1800439,Fusion Junction 439,1,New Delhi,"Plot 396, Hauz Khas, New Delhi",Hauz Khas,77.193761,28.609644,"Chinese, Mexican, North Indian",880,Indian Rupees(Rs.),No,Yes,2,3.2,Orange,Average,276
+1800440,The Corner 440,1,Chennai,"Plot 102, T. Nagar, Chennai",T. Nagar,80.242543,13.104479,"Continental, Japanese",310,Indian Rupees(Rs.),No,Yes,1,4.6,Dark Green,Excellent,120
+1800441,Golden House 441,1,Mumbai,"Plot 196, Bandra West, Mumbai",Bandra West,72.91784,19.101698,Cafe,3725,Indian Rupees(Rs.),Yes,No,4,0.0,White,Not rated,3
+1800442,Coastal House 442,1,Pune,"Plot 41, Shivaji Nagar, Pune",Shivaji Nagar,73.913082,18.487426,Chinese,850,Indian Rupees(Rs.),No,No,2,4.1,Green,Very Good,204
+1800443,Copper Hub 443,1,New Delhi,"Plot 301, Karol Bagh, New Delhi",Karol Bagh,77.168012,28.63937,Seafood,500,Indian Rupees(Rs.),No,Yes,1,3.0,Orange,Average,106
+1800444,Blue Tandoor 444,1,Bengaluru,"Plot 110, Koramangala, Bengaluru",Koramangala,77.550252,13.01248,"South Indian, Mughlai, Continental",1095,Indian Rupees(Rs.),No,No,2,3.7,Yellow,Good,39
+1800445,Coastal House 445,1,Bengaluru,"Plot 337, MG Road, Bengaluru",MG Road,77.559519,12.974152,"Mexican, Bakery, Street Food",475,Indian Rupees(Rs.),No,Yes,1,2.4,Red,Poor,60
+1800446,Green Hub 446,1,Bengaluru,"Plot 58, Jayanagar, Bengaluru",Jayanagar,77.638075,12.931921,Chinese,745,Indian Rupees(Rs.),Yes,Yes,2,4.2,Green,Very Good,454
+1800447,Copper Atelier 447,1,New Delhi,"Plot 159, Hauz Khas, New Delhi",Hauz Khas,77.252371,28.619768,Desserts,535,Indian Rupees(Rs.),No,Yes,1,4.0,Green,Very Good,190
+1800448,Artisan Lounge 448,1,New Delhi,"Plot 417, Hauz Khas, New Delhi",Hauz Khas,77.213516,28.590648,"Biryani, Bakery, Fast Food",985,Indian Rupees(Rs.),Yes,No,2,4.1,Green,Very Good,173
+1800449,Green Courtyard 449,1,Kolkata,"Plot 230, New Town, Kolkata",New Town,88.36963,22.581321,"Fast Food, Cafe, Bakery",270,Indian Rupees(Rs.),Yes,No,1,3.5,Yellow,Good,524
+1800450,Royal Garden 450,1,Bengaluru,"Plot 400, MG Road, Bengaluru",MG Road,77.567722,12.970609,"Japanese, South Indian, Cafe",1580,Indian Rupees(Rs.),No,Yes,3,4.1,Green,Very Good,1253
+1800451,The Atelier 451,1,Mumbai,"Plot 248, Juhu, Mumbai",Juhu,72.883407,19.102535,"Biryani, Chinese",1365,Indian Rupees(Rs.),Yes,Yes,2,3.7,Yellow,Good,18
+1800452,Artisan Terrace 452,1,Mumbai,"Plot 261, Andheri West, Mumbai",Andheri West,72.885363,19.090505,"Desserts, South Indian",645,Indian Rupees(Rs.),No,Yes,1,4.2,Green,Very Good,17
+1800453,Heritage Pavilion 453,1,Mumbai,"Plot 45, Colaba, Mumbai",Colaba,72.826944,19.130999,Desserts,905,Indian Rupees(Rs.),No,Yes,2,4.1,Green,Very Good,410
+1800454,Golden Lounge 454,1,Hyderabad,"Plot 340, Madhapur, Hyderabad",Madhapur,78.387501,17.44408,"Bakery, South Indian, Cafe",670,Indian Rupees(Rs.),No,Yes,2,0.0,White,Not rated,1
+1800455,Metro Corner 455,1,Hyderabad,"Plot 13, Madhapur, Hyderabad",Madhapur,78.530854,17.369215,"Chinese, Healthy Food",420,Indian Rupees(Rs.),No,Yes,1,3.1,Orange,Average,50
+1800456,Blue Corner 456,1,New Delhi,"Plot 138, Saket, New Delhi",Saket,77.226137,28.557795,"Mughlai, North Indian",485,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,0
+1800457,Royal Plate 457,1,Bengaluru,"Plot 403, HSR Layout, Bengaluru",HSR Layout,77.622121,13.031738,"Thai, Biryani",520,Indian Rupees(Rs.),No,Yes,1,3.5,Yellow,Good,187
+1800458,Coastal Table 458,184,Singapore,"Plot 232, Clarke Quay, Singapore",Clarke Quay,103.817769,1.347002,"Continental, Cafe",120,Dollar($),Yes,No,3,0.0,White,Not rated,2
+1800459,Imperial Palace 459,1,Bengaluru,"Plot 189, MG Road, Bengaluru",MG Road,77.556476,12.96669,"Cafe, Mughlai",1105,Indian Rupees(Rs.),No,No,2,3.5,Yellow,Good,140
+1800460,Artisan Cafe 460,1,Pune,"Plot 94, Viman Nagar, Pune",Viman Nagar,73.850357,18.523117,"Continental, American",985,Indian Rupees(Rs.),Yes,Yes,2,3.5,Yellow,Good,103
+1800461,Urban Corner 461,1,Pune,"Plot 227, Baner, Pune",Baner,73.885379,18.462265,"Mediterranean, Desserts",415,Indian Rupees(Rs.),No,Yes,1,2.8,Orange,Average,419
+1800462,Golden House 462,1,Hyderabad,"Plot 274, Banjara Hills, Hyderabad",Banjara Hills,78.477433,17.359837,North Indian,1080,Indian Rupees(Rs.),No,No,2,3.0,Orange,Average,489
+1800463,Bistro Pavilion 463,1,New Delhi,"Plot 105, Rajouri Garden, New Delhi",Rajouri Garden,77.228183,28.599977,"Pizza, Cafe, Mughlai",710,Indian Rupees(Rs.),No,Yes,2,4.5,Dark Green,Excellent,1101
+1800464,Royal Tandoor 464,215,London,"Plot 230, Covent Garden, London",Covent Garden,-0.145037,51.529029,"Continental, North Indian",50,Pounds(£),No,Yes,2,4.5,Dark Green,Excellent,74
+1800465,Saffron Tandoor 465,1,New Delhi,"Plot 286, Karol Bagh, New Delhi",Karol Bagh,77.261494,28.641948,Biryani,1045,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,21
+1800466,Saffron Atelier 466,1,Hyderabad,"Plot 149, Gachibowli, Hyderabad",Gachibowli,78.437809,17.364519,Chinese,2305,Indian Rupees(Rs.),Yes,No,4,4.0,Green,Very Good,103
+1800467,Metro Terrace 467,1,Bengaluru,"Plot 271, MG Road, Bengaluru",MG Road,77.629882,13.034079,"Cafe, Street Food, Bakery",1165,Indian Rupees(Rs.),No,No,2,3.9,Yellow,Good,98
+1800468,Little House 468,1,Chennai,"Plot 316, T. Nagar, Chennai",T. Nagar,80.265661,13.10706,Fast Food,465,Indian Rupees(Rs.),No,No,1,4.3,Green,Very Good,397
+1800469,Imperial Bazaar 469,1,Pune,"Plot 324, Koregaon Park, Pune",Koregaon Park,73.834561,18.508016,Italian,845,Indian Rupees(Rs.),No,Yes,2,3.7,Yellow,Good,38
+1800470,Heritage Pavilion 470,1,Chennai,"Plot 87, Nungambakkam, Chennai",Nungambakkam,80.325191,13.039492,Biryani,1540,Indian Rupees(Rs.),Yes,No,3,3.6,Yellow,Good,27
+1800471,Blue Terrace 471,1,Hyderabad,"Plot 371, Gachibowli, Hyderabad",Gachibowli,78.461383,17.397449,"Fast Food, Bakery",980,Indian Rupees(Rs.),No,Yes,2,4.3,Green,Very Good,152
+1800472,Little House 472,1,New Delhi,"Plot 238, Khan Market, New Delhi",Khan Market,77.182436,28.652117,"Italian, Street Food, Bakery",665,Indian Rupees(Rs.),Yes,Yes,2,3.9,Yellow,Good,73
+1800473,Golden Kitchen 473,1,Kolkata,"Plot 262, Park Street, Kolkata",Park Street,88.373458,22.609669,"Street Food, Thai, Continental",930,Indian Rupees(Rs.),No,No,2,0.0,White,Not rated,3
+1800474,Chef's Palace 474,1,New Delhi,"Plot 271, Rajouri Garden, New Delhi",Rajouri Garden,77.205377,28.66231,"Fast Food, Healthy Food",650,Indian Rupees(Rs.),Yes,Yes,2,2.4,Red,Poor,167
+1800475,Golden Hub 475,1,Bengaluru,"Plot 107, Indiranagar, Bengaluru",Indiranagar,77.593987,13.037657,"Thai, North Indian",405,Indian Rupees(Rs.),No,Yes,1,3.1,Orange,Average,341
+1800476,Saffron Hub 476,1,Pune,"Plot 401, Shivaji Nagar, Pune",Shivaji Nagar,73.861841,18.4999,"American, Cafe, Continental",510,Indian Rupees(Rs.),No,Yes,1,3.7,Yellow,Good,130
+1800477,Royal Courtyard 477,1,Hyderabad,"Plot 354, Banjara Hills, Hyderabad",Banjara Hills,78.478834,17.371758,Italian,370,Indian Rupees(Rs.),No,No,1,3.0,Orange,Average,180
+1800478,Imperial Corner 478,1,Mumbai,"Plot 84, Andheri West, Mumbai",Andheri West,72.835574,19.062778,"Fast Food, Pizza",660,Indian Rupees(Rs.),No,No,1,3.2,Orange,Average,87
+1800479,Metro Pavilion 479,1,Mumbai,"Plot 365, Powai, Mumbai",Powai,72.901677,19.055248,"Continental, Mexican",2385,Indian Rupees(Rs.),Yes,No,3,3.3,Orange,Average,74
+1800480,Little Atelier 480,1,Hyderabad,"Plot 272, Jubilee Hills, Hyderabad",Jubilee Hills,78.47865,17.337796,Biryani,770,Indian Rupees(Rs.),Yes,No,2,3.6,Yellow,Good,54
+1800481,Grand Pavilion 481,1,Bengaluru,"Plot 438, HSR Layout, Bengaluru",HSR Layout,77.523792,12.942526,"South Indian, North Indian",4680,Indian Rupees(Rs.),Yes,No,4,4.8,Dark Green,Excellent,1377
+1800482,Grand Table 482,1,Pune,"Plot 358, Baner, Pune",Baner,73.844876,18.518953,Biryani,340,Indian Rupees(Rs.),No,Yes,1,4.3,Green,Very Good,228
+1800483,Artisan Garden 483,1,Chennai,"Plot 65, Nungambakkam, Chennai",Nungambakkam,80.278022,13.120749,"Bakery, Continental",2005,Indian Rupees(Rs.),No,No,3,3.2,Orange,Average,387
+1800484,Urban Bowl 484,1,Hyderabad,"Plot 378, Banjara Hills, Hyderabad",Banjara Hills,78.500823,17.346925,"Mediterranean, South Indian",1360,Indian Rupees(Rs.),No,Yes,3,4.2,Green,Very Good,449
+1800485,Copper Courtyard 485,1,New Delhi,"Plot 164, Saket, New Delhi",Saket,77.157875,28.630373,"Cafe, Italian, South Indian",820,Indian Rupees(Rs.),Yes,Yes,2,3.1,Orange,Average,44
+1800486,Heritage Bowl 486,1,Mumbai,"Plot 449, Colaba, Mumbai",Colaba,72.929424,19.052845,"American, Chinese",2420,Indian Rupees(Rs.),No,No,3,3.9,Yellow,Good,545
+1800487,Urban Garden 487,1,Hyderabad,"Plot 120, Gachibowli, Hyderabad",Gachibowli,78.480384,17.402731,"Desserts, Japanese",895,Indian Rupees(Rs.),No,Yes,2,3.2,Orange,Average,94
+1800488,Little Bowl 488,1,New Delhi,"Plot 267, Hauz Khas, New Delhi",Hauz Khas,77.213938,28.599015,"Chinese, North Indian",345,Indian Rupees(Rs.),No,Yes,1,4.1,Green,Very Good,27
+1800489,Green Junction 489,1,Mumbai,"Plot 235, Powai, Mumbai",Powai,72.914838,19.076938,"Continental, Italian, Mughlai",2125,Indian Rupees(Rs.),No,No,3,4.0,Green,Very Good,351
+1800490,Little Plate 490,214,Dubai,"Plot 77, Jumeirah, Dubai",Jumeirah,55.291427,25.125046,South Indian,270,Emirati Diram(AED),Yes,No,3,4.3,Green,Very Good,157
+1800491,Artisan Terrace 491,1,Mumbai,"Plot 80, Bandra West, Mumbai",Bandra West,72.841084,19.074525,"Seafood, Mediterranean",445,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,402
+1800492,Green Cantina 492,1,New Delhi,"Plot 292, Khan Market, New Delhi",Khan Market,77.204189,28.607377,"Thai, Japanese, Chinese",735,Indian Rupees(Rs.),No,Yes,2,3.7,Yellow,Good,139
+1800493,Bistro Cafe 493,1,New Delhi,"Plot 255, Khan Market, New Delhi",Khan Market,77.214808,28.635155,"Biryani, Seafood",910,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,142
+1800494,Blue Cantina 494,1,Bengaluru,"Plot 419, Koramangala, Bengaluru",Koramangala,77.567625,13.05937,Seafood,3775,Indian Rupees(Rs.),Yes,Yes,4,0.0,White,Not rated,1
+1800495,Saffron Cantina 495,1,Chennai,"Plot 224, Velachery, Chennai",Velachery,80.285922,13.116755,South Indian,460,Indian Rupees(Rs.),No,No,1,3.8,Yellow,Good,141
+1800496,Green Garden 496,1,New Delhi,"Plot 262, Khan Market, New Delhi",Khan Market,77.220819,28.599337,"North Indian, Italian, Continental",415,Indian Rupees(Rs.),No,Yes,1,0.0,White,Not rated,3
+1800497,Fusion Garden 497,1,Hyderabad,"Plot 377, Secunderabad, Hyderabad",Secunderabad,78.482937,17.400554,"Chinese, Italian",840,Indian Rupees(Rs.),No,No,2,3.5,Yellow,Good,200
+1800498,Bistro Table 498,215,London,"Plot 241, Camden, London",Camden,-0.092052,51.469678,"Continental, Mexican, Chinese",30,Pounds(£),No,Yes,1,3.7,Yellow,Good,70
+1800499,Green Pavilion 499,1,Kolkata,"Plot 275, Park Street, Kolkata",Park Street,88.365294,22.548334,Fast Food,260,Indian Rupees(Rs.),No,No,1,3.5,Yellow,Good,94
+1800500,Golden Terrace 500,1,Chennai,"Plot 329, Nungambakkam, Chennai",Nungambakkam,80.268406,13.105476,Desserts,580,Indian Rupees(Rs.),No,Yes,2,4.2,Green,Very Good,116
+1800501,Artisan Garden 501,1,Hyderabad,"Plot 314, Banjara Hills, Hyderabad",Banjara Hills,78.527667,17.398333,Seafood,650,Indian Rupees(Rs.),Yes,Yes,2,2.7,Orange,Average,20
+1800502,Imperial Atelier 502,1,New Delhi,"Plot 385, Karol Bagh, New Delhi",Karol Bagh,77.191454,28.645626,"Biryani, Mughlai, Chinese",405,Indian Rupees(Rs.),No,Yes,1,3.2,Orange,Average,89
+1800503,Velvet Terrace 503,1,New Delhi,"Plot 284, Khan Market, New Delhi",Khan Market,77.223741,28.633327,"Cafe, Desserts",760,Indian Rupees(Rs.),No,Yes,2,3.1,Orange,Average,121
+1800504,Fusion Atelier 504,1,New Delhi,"Plot 169, Khan Market, New Delhi",Khan Market,77.183094,28.605036,"North Indian, Thai",2405,Indian Rupees(Rs.),Yes,Yes,4,4.8,Dark Green,Excellent,133
+1800505,Blue House 505,1,Bengaluru,"Plot 381, Whitefield, Bengaluru",Whitefield,77.608202,12.964838,"Italian, South Indian",1995,Indian Rupees(Rs.),No,No,3,3.7,Yellow,Good,68
+1800506,Velvet Plate 506,1,New Delhi,"Plot 332, Connaught Place, New Delhi",Connaught Place,77.145483,28.625238,"Street Food, Chinese, Thai",1565,Indian Rupees(Rs.),No,No,3,0.0,White,Not rated,0
+1800507,Grand Bazaar 507,1,New Delhi,"Plot 169, Saket, New Delhi",Saket,77.119403,28.604191,"Mexican, Bakery, Continental",670,Indian Rupees(Rs.),No,No,2,4.9,Dark Green,Excellent,179
+1800508,Royal Grill 508,1,New Delhi,"Plot 182, Karol Bagh, New Delhi",Karol Bagh,77.173197,28.673284,Fast Food,485,Indian Rupees(Rs.),No,Yes,1,2.8,Orange,Average,219
+1800509,Saffron House 509,1,New Delhi,"Plot 59, Hauz Khas, New Delhi",Hauz Khas,77.20533,28.661878,"Chinese, Italian, American",970,Indian Rupees(Rs.),No,Yes,2,3.6,Yellow,Good,70
+1800510,Heritage Lounge 510,1,New Delhi,"Plot 62, Hauz Khas, New Delhi",Hauz Khas,77.2252,28.598478,Biryani,2975,Indian Rupees(Rs.),Yes,No,4,3.7,Yellow,Good,42
+1800511,Chef's Cantina 511,1,Bengaluru,"Plot 245, Indiranagar, Bengaluru",Indiranagar,77.566843,12.96917,"Thai, Healthy Food",1290,Indian Rupees(Rs.),Yes,Yes,2,0.0,White,Not rated,1
+1800512,Saffron Tandoor 512,1,New Delhi,"Plot 26, Karol Bagh, New Delhi",Karol Bagh,77.162018,28.627269,Mexican,490,Indian Rupees(Rs.),No,Yes,1,4.3,Green,Very Good,42
+1800513,Grand Hub 513,215,London,"Plot 17, Covent Garden, London",Covent Garden,-0.147989,51.441015,"Thai, Italian",45,Pounds(£),No,No,2,3.7,Yellow,Good,56
+1800514,Saffron Terrace 514,1,Chennai,"Plot 210, Nungambakkam, Chennai",Nungambakkam,80.289922,13.077477,"Street Food, Biryani, Cafe",945,Indian Rupees(Rs.),No,No,2,4.1,Green,Very Good,59
+1800515,Little Bazaar 515,1,New Delhi,"Plot 253, Connaught Place, New Delhi",Connaught Place,77.250075,28.587818,"Thai, North Indian, Mexican",995,Indian Rupees(Rs.),No,Yes,2,3.8,Yellow,Good,13
+1800516,Grand Junction 516,1,Mumbai,"Plot 439, Colaba, Mumbai",Colaba,72.889547,19.064566,Mughlai,960,Indian Rupees(Rs.),Yes,Yes,2,3.4,Orange,Average,107
+1800517,Artisan Cafe 517,1,New Delhi,"Plot 195, Connaught Place, New Delhi",Connaught Place,77.23661,28.619114,"Chinese, Continental",1145,Indian Rupees(Rs.),No,No,2,2.7,Orange,Average,35
+1800518,Velvet Hub 518,1,Bengaluru,"Plot 358, MG Road, Bengaluru",MG Road,77.580871,12.866027,"South Indian, Desserts, Continental",610,Indian Rupees(Rs.),No,No,1,3.2,Orange,Average,351
+1800519,Bistro Lounge 519,1,Kolkata,"Plot 115, Park Street, Kolkata",Park Street,88.396664,22.509931,"Cafe, North Indian",720,Indian Rupees(Rs.),Yes,Yes,2,3.5,Yellow,Good,48
+1800520,Golden Grill 520,1,New Delhi,"Plot 102, Rajouri Garden, New Delhi",Rajouri Garden,77.242616,28.61944,"South Indian, Desserts",410,Indian Rupees(Rs.),No,No,1,3.9,Yellow,Good,80
+1800011,Green Bazaar 11,1,New Delhi,"Plot 439, Saket, New Delhi",Saket,77.214497,28.651209,Continental,460,Indian Rupees(Rs.),No,No,1,3.7,Yellow,Good,295
+1800026,Green Palace 26,1,Mumbai,"Plot 71, Powai, Mumbai",Powai,72.872536,19.045783,Chinese,4050,Indian Rupees(Rs.),Yes,No,4,3.7,Yellow,Good,140
+1800061,Spice Kitchen 61,1,New Delhi,"Plot 13, Connaught Place, New Delhi",Connaught Place,77.141206,28.628774,"Italian, Chinese, Street Food",1515,Indian Rupees(Rs.),Yes,Yes,3,3.7,Yellow,Good,111

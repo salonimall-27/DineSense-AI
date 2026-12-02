@@ -1,0 +1,21 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local SQLite database (auto-generated on startup)
+database/*.db
+database/*.sqlite*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
